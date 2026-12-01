@@ -12,7 +12,8 @@ window.REELS = [
 "text": "El mapa en una página",
 "sub": "La asignatura recorre este camino.",
 "d": 6,
-"cap": "La asignatura recorre este camino."
+"cap": "La asignatura recorre este camino.",
+"say": "Vamos con el mapa en una página. La asignatura recorre este camino. Cada paso usa lo del anterior."
 },
 {
 "t": "steps",
@@ -24,7 +25,8 @@ window.REELS = [
 "Programar una FPGA con esquemáticos y con VHDL."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, explicar cómo funcionan los sistemas digitales. Después, analizar y sintetizar circuitos digitales. Analizar es entender uno que ya existe. Sintetizar es diseñar uno a partir de una descripción. Luego, usar instrumentación básica y software de simulación. Y por último, programar una FPGA con esquemáticos y con VHDL."
 },
 {
 "t": "end",
@@ -33,7 +35,8 @@ window.REELS = [
 "Explicar cómo funcionan los sistemas digitales.",
 "Analizar y sintetizar circuitos digitales. Analizar es entender uno que ya existe.…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La asignatura recorre este camino. Explicar cómo funcionan los sistemas digitales. Con esto ya tienes lo importante de el mapa en una página."
 }
 ]
 },
@@ -49,7 +52,8 @@ window.REELS = [
 "text": "Herramientas del laboratorio",
 "sub": "Se trabaja con placas de desarrollo Basys con una FPGA de Xilinx y el entorno Xilinx ISE .",
 "d": 6,
-"cap": "Se trabaja con placas de desarrollo Basys con una FPGA de Xilinx y el entorno Xilinx ISE ."
+"cap": "Se trabaja con placas de desarrollo Basys con una FPGA de Xilinx y el entorno Xilinx ISE .",
+"say": "Vamos con herramientas del laboratorio. Se trabaja con placas de desarrollo Basys con una FPGA de Xilinx y el entorno Xilinx ISE. Una FPGA es un chip que puedes «reconfigurar» para que se comporte como el circuito digital que has diseñado."
 },
 {
 "t": "steps",
@@ -60,7 +64,16 @@ window.REELS = [
 "VHDL : lo escribes como texto."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, esquemático : dibujas las puertas y los bloques. Después, diagrama de estados : dibujas los estados y las transiciones. Y por último, VHDL : lo escribes como texto."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "Describe el circuito (tabla, ecuación o diagrama).",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Describe el circuito (tabla, ecuación o diagrama). Simplifica y comprueba con simulación. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -69,7 +82,8 @@ window.REELS = [
 "Esquemático : dibujas las puertas y los bloques.",
 "Diagrama de estados : dibujas los estados y las transiciones."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Se trabaja con placas de desarrollo Basys con una FPGA de Xilinx y el entorno Xilinx ISE. Esquemático : dibujas las puertas y los bloques. Con esto ya tienes lo importante de herramientas del laboratorio."
 }
 ]
 },
@@ -85,7 +99,8 @@ window.REELS = [
 "text": "Por qué un ingeniero necesita lógica digital",
 "sub": "Un sistema digital procesa información con valores discretos, casi siempre 0 y 1.",
 "d": 6,
-"cap": "Es robusto frente al ruido y se puede diseñar con reglas exactas."
+"cap": "Es robusto frente al ruido y se puede diseñar con reglas exactas.",
+"say": "Vamos con por qué un ingeniero necesita lógica digital. Un sistema digital procesa información con valores discretos, casi siempre 0 y 1. Es robusto frente al ruido y se puede diseñar con reglas exactas."
 },
 {
 "t": "steps",
@@ -95,14 +110,16 @@ window.REELS = [
 "La lógica digital está en todas partes: controladores, ordenadores, sensores con salida…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, el diseño se verifica en simulación antes de fabricar la placa. Y por último, la lógica digital está en todas partes: controladores, ordenadores, sensores con salida binaria."
 },
 {
 "t": "text",
 "head": "Cómo se trabaja en la asignatura",
 "body": "Describe el circuito (tabla, ecuación o diagrama).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Describe el circuito (tabla, ecuación o diagrama). Simplifica y comprueba con simulación. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -111,7 +128,8 @@ window.REELS = [
 "El diseño se verifica en simulación antes de fabricar la placa.",
 "La lógica digital está en todas partes: controladores, ordenadores, sensores con salida…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un sistema digital procesa información con valores discretos, casi siempre 0 y 1. El diseño se verifica en simulación antes de fabricar la placa. Con esto ya tienes lo importante de por qué un ingeniero necesita lógica digital."
 }
 ]
 },
@@ -127,7 +145,8 @@ window.REELS = [
 "text": "Analógico frente a digital",
 "sub": "Una señal analógica puede tomar cualquier valor entre dos extremos (la tensión de un micrófono).",
 "d": 6,
-"cap": "Una señal analógica puede tomar cualquier valor entre dos extremos (la tensión de un micrófono)."
+"cap": "Una señal analógica puede tomar cualquier valor entre dos extremos (la tensión de un micrófono).",
+"say": "Vamos con analógico frente a digital. Una señal analógica puede tomar cualquier valor entre dos extremos (la tensión de un micrófono). Una señal digital solo toma un conjunto finito de valores, casi siempre dos: 0 y 1."
 },
 {
 "t": "steps",
@@ -138,7 +157,8 @@ window.REELS = [
 "Es programable. El mismo hardware hace cosas distintas según el código."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, aguanta el ruido. Si un 1 es «unos 5 V» y le llegan 4,6 V, sigue siendo un 1. El circuito siguiente lo limpia. Después, se puede copiar sin pérdida. Un fichero se duplica bit a bit. Y por último, es programable. El mismo hardware hace cosas distintas según el código."
 },
 {
 "t": "end",
@@ -147,7 +167,8 @@ window.REELS = [
 "Aguanta el ruido. Si un 1 es «unos 5 V» y le llegan 4,6 V, sigue siendo un 1. El…",
 "Se puede copiar sin pérdida. Un fichero se duplica bit a bit."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una señal analógica puede tomar cualquier valor entre dos extremos (la tensión de un micrófono). Aguanta el ruido. Si un 1 es «unos 5 V» y le llegan 4,6 V, sigue siendo un 1. El circuito siguiente lo limpia. Con esto ya tienes lo importante de analógico frente a digital."
 }
 ]
 },
@@ -163,7 +184,8 @@ window.REELS = [
 "text": "Representar 0 y 1 con tensiones",
 "sub": "Un 1 y un 0 son rangos de tensión, no valores exactos.",
 "d": 6,
-"cap": "Un 1 y un 0 son rangos de tensión, no valores exactos."
+"cap": "Un 1 y un 0 son rangos de tensión, no valores exactos.",
+"say": "Vamos con representar 0 y 1 con tensiones. Un 1 y un 0 son rangos de tensión, no valores exactos. Entre ellos hay una zona prohibida."
 },
 {
 "t": "steps",
@@ -174,7 +196,8 @@ window.REELS = [
 "Lo verás en detalle en el Tema 4 ."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un 1 y un 0 son rangos de tensión, no valores exactos. La segunda: entre ellos hay una zona prohibida. Y la tercera: lo verás en detalle en el Tema 4."
 },
 {
 "t": "end",
@@ -183,7 +206,8 @@ window.REELS = [
 "Entre ellos hay una zona prohibida.",
 "Lo verás en detalle en el Tema 4 ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un 1 y un 0 son rangos de tensión, no valores exactos. Entre ellos hay una zona prohibida. Con esto ya tienes lo importante de representar 0 y 1 con tensiones."
 }
 ]
 },
@@ -199,7 +223,8 @@ window.REELS = [
 "text": "Lógica positiva y negativa",
 "sub": "En lógica positiva el nivel alto significa 1.",
 "d": 6,
-"cap": "En lógica positiva el nivel alto significa 1."
+"cap": "En lógica positiva el nivel alto significa 1.",
+"say": "Vamos con lógica positiva y negativa. En lógica positiva el nivel alto significa 1. En lógica negativa, el nivel alto significa 0."
 },
 {
 "t": "steps",
@@ -210,7 +235,8 @@ window.REELS = [
 "Casi todo lo que verás es lógica positiva."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: en lógica positiva el nivel alto significa 1. La segunda: en lógica negativa, el nivel alto significa 0. Y la tercera: casi todo lo que verás es lógica positiva."
 },
 {
 "t": "end",
@@ -219,7 +245,8 @@ window.REELS = [
 "En lógica negativa , el nivel alto significa 0.",
 "Casi todo lo que verás es lógica positiva."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En lógica positiva el nivel alto significa 1. En lógica negativa, el nivel alto significa 0. Con esto ya tienes lo importante de lógica positiva y negativa."
 }
 ]
 },
@@ -235,7 +262,8 @@ window.REELS = [
 "text": "Tipos de sistemas digitales",
 "sub": "Un sistema combinacional no recuerda nada.",
 "d": 6,
-"cap": "Un sistema combinacional no recuerda nada."
+"cap": "Un sistema combinacional no recuerda nada.",
+"say": "Vamos con tipos de sistemas digitales. Un sistema combinacional no recuerda nada. Un sistema secuencial tiene memoria y un reloj."
 },
 {
 "t": "steps",
@@ -245,7 +273,16 @@ window.REELS = [
 "Un sistema secuencial tiene memoria y un reloj."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un sistema combinacional no recuerda nada. La segunda: un sistema secuencial tiene memoria y un reloj."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "En lógica positiva, el nivel alto (la tensión más alta) es 1 y el bajo es 0.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? En lógica positiva, el nivel alto (la tensión más alta) es 1 y el bajo es 0. En lógica negativa, es al revés. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -253,7 +290,8 @@ window.REELS = [
 "Un sistema combinacional no recuerda nada.",
 "Un sistema secuencial tiene memoria y un reloj."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un sistema combinacional no recuerda nada. Un sistema secuencial tiene memoria y un reloj. Con esto ya tienes lo importante de tipos de sistemas digitales."
 }
 ]
 },
@@ -269,7 +307,8 @@ window.REELS = [
 "text": "Analógico frente a digital",
 "sub": "Una señal analógica puede tomar cualquier valor dentro de un rango.",
 "d": 6,
-"cap": "Una digital solo toma valores dentro de unos rangos definidos, que representan 0 y 1."
+"cap": "Una digital solo toma valores dentro de unos rangos definidos, que representan 0 y 1.",
+"say": "Vamos con analógico frente a digital. Una señal analógica puede tomar cualquier valor dentro de un rango. Una digital solo toma valores dentro de unos rangos definidos, que representan 0 y 1."
 },
 {
 "t": "steps",
@@ -279,14 +318,16 @@ window.REELS = [
 "Por eso una señal digital se regenera en cada etapa y no acumula el ruido."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, los niveles válidos tienen zonas prohibidas entre ellas, que dan margen frente al ruido. Y por último, por eso una señal digital se regenera en cada etapa y no acumula el ruido."
 },
 {
 "t": "text",
 "head": "Lógica positiva y negativa",
 "body": "En lógica positiva, el nivel alto (la tensión más alta) es 1 y el bajo es 0.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? En lógica positiva, el nivel alto (la tensión más alta) es 1 y el bajo es 0. En lógica negativa, es al revés. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -295,7 +336,8 @@ window.REELS = [
 "Los niveles válidos tienen zonas prohibidas entre ellas, que dan margen frente al ruido.",
 "Por eso una señal digital se regenera en cada etapa y no acumula el ruido."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una señal analógica puede tomar cualquier valor dentro de un rango. Los niveles válidos tienen zonas prohibidas entre ellas, que dan margen frente al ruido. Con esto ya tienes lo importante de analógico frente a digital."
 }
 ]
 },
@@ -311,7 +353,8 @@ window.REELS = [
 "text": "Binario, octal y hexadecimal",
 "sub": "En decimal cada posición vale una potencia de 10.",
 "d": 6,
-"cap": "En decimal cada posición vale una potencia de 10."
+"cap": "En decimal cada posición vale una potencia de 10.",
+"say": "Vamos con binario, octal y hexadecimal. En decimal cada posición vale una potencia de 10. Del decimal al binario: divide entre 2 una y otra vez y apunta los restos."
 },
 {
 "t": "steps",
@@ -322,7 +365,16 @@ window.REELS = [
 "Lee los restos de abajo arriba."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: en decimal cada posición vale una potencia de 10. La segunda: del decimal al binario: divide entre 2 una y otra vez y apunta los restos. Y la tercera: lee los restos de abajo arriba."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "Escribe el valor absoluto en binario con n bits.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Escribe el valor absoluto en binario con n bits. Invierte todos los bits. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -331,7 +383,8 @@ window.REELS = [
 "Del decimal al binario: divide entre 2 una y otra vez y apunta los restos.",
 "Lee los restos de abajo arriba."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En decimal cada posición vale una potencia de 10. Del decimal al binario: divide entre 2 una y otra vez y apunta los restos. Con esto ya tienes lo importante de binario, octal y hexadecimal."
 }
 ]
 },
@@ -347,7 +400,8 @@ window.REELS = [
 "text": "Sistemas de numeración",
 "sub": "1011 (binario) = 1·8 + 0·4 + 1·2 + 1·1 = 11 (decimal) · B (hexadecimal) = 1011",
 "d": 6,
-"cap": "1011 (binario) = 1·8 + 0·4 + 1·2 + 1·1 = 11 (decimal) · B (hexadecimal) = 1011"
+"cap": "1011 (binario) = 1·8 + 0·4 + 1·2 + 1·1 = 11 (decimal) · B (hexadecimal) = 1011",
+"say": "Vamos con sistemas de numeración. 1011 (binario) = 1·8 + 0·4 + 1·2 + 1·1 = 11 (decimal) · B (hexadecimal) = 1011."
 },
 {
 "t": "steps",
@@ -357,14 +411,16 @@ window.REELS = [
 "Octal (base 8) y hexadecimal (base 16): agrupan bits en 3 y en 4. Un dígito hexadecimal…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, binario : base 2, cifras 0 y 1. Cada posición vale una potencia de 2. Y por último, octal (base 8) y hexadecimal (base 16): agrupan bits en 3 y en 4. Un dígito hexadecimal equivale a 4 bits."
 },
 {
 "t": "text",
 "head": "Complemento a dos",
 "body": "Escribe el valor absoluto en binario con n bits.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Escribe el valor absoluto en binario con n bits. Invierte todos los bits. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -373,7 +429,8 @@ window.REELS = [
 "Binario : base 2, cifras 0 y 1. Cada posición vale una potencia de 2.",
 "Octal (base 8) y hexadecimal (base 16): agrupan bits en 3 y en 4. Un dígito hexadecimal…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. 1011 (binario) = 1·8 + 0·4 + 1·2 + 1·1 = 11 (decimal) · B (hexadecimal) = 1011. Binario : base 2, cifras 0 y 1. Cada posición vale una potencia de 2. Con esto ya tienes lo importante de sistemas de numeración."
 }
 ]
 },
@@ -389,7 +446,8 @@ window.REELS = [
 "text": "Códigos",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con códigos."
 },
 {
 "t": "steps",
@@ -399,7 +457,8 @@ window.REELS = [
 "Gray : dos códigos consecutivos difieren en un solo bit. Sirve para evitar errores en sensores…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, BCD : cada cifra decimal en 4 bits (38 = 0011 1000). Y por último, gray : dos códigos consecutivos difieren en un solo bit. Sirve para evitar errores en sensores y contadores."
 },
 {
 "t": "end",
@@ -407,7 +466,8 @@ window.REELS = [
 "BCD : cada cifra decimal en 4 bits (38 = 0011 1000).",
 "Gray : dos códigos consecutivos difieren en un solo bit. Sirve para evitar errores en…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. BCD : cada cifra decimal en 4 bits (38 = 0011 1000). Gray : dos códigos consecutivos difieren en un solo bit. Sirve para evitar errores en sensores y contadores. Con esto ya tienes lo importante de códigos."
 }
 ]
 },
@@ -423,7 +483,8 @@ window.REELS = [
 "text": "Números con signo: complemento a dos",
 "sub": "Con n bits hay 2 n combinaciones.",
 "d": 6,
-"cap": "Con n bits hay 2 n combinaciones."
+"cap": "Con n bits hay 2 n combinaciones.",
+"say": "Vamos con números con signo: complemento a dos. Con n bits hay 2 n combinaciones. Para repartirlas entre positivos y negativos se usa el complemento a dos (C2)."
 },
 {
 "t": "steps",
@@ -434,14 +495,16 @@ window.REELS = [
 "El bit más significativo (MSB) es el signo : 0 positivo, 1 negativo."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: con n bits hay 2 n combinaciones. La segunda: para repartirlas entre positivos y negativos se usa el complemento a dos (C2). Y la tercera: el bit más significativo (MSB) es el signo : 0 positivo, 1 negativo."
 },
 {
 "t": "text",
 "head": "✅ Resultado final",
 "body": "✅ Resultado final (a) 11011011 .",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? ✅ Resultado final (a) 11011011. (b) 00011001 = 25. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -450,7 +513,8 @@ window.REELS = [
 "Para repartirlas entre positivos y negativos se usa el complemento a dos (C2) .",
 "El bit más significativo (MSB) es el signo : 0 positivo, 1 negativo."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Con n bits hay 2 n combinaciones. Para repartirlas entre positivos y negativos se usa el complemento a dos (C2). Con esto ya tienes lo importante de números con signo: complemento a dos."
 }
 ]
 },
@@ -466,7 +530,8 @@ window.REELS = [
 "text": "Escribir −23 en complemento a dos, paso a paso",
 "sub": "Para un número negativo en n bits se parte de su módulo, se invierten todos los bits y se suma 1.",
 "d": 6,
-"cap": "Para un número negativo en n bits se parte de su módulo, se invierten todos los bits y se suma 1."
+"cap": "Para un número negativo en n bits se parte de su módulo, se invierten todos los bits y se suma 1.",
+"say": "Vamos con escribir −23 en complemento a dos, paso a paso. Para un número negativo en n bits se parte de su módulo, se invierten todos los bits y se suma 1. Después se comprueba el resultado sumándolo con el positivo: la suma debe dar cero."
 },
 {
 "t": "steps",
@@ -476,14 +541,16 @@ window.REELS = [
 "Después se comprueba el resultado sumándolo con el positivo: la suma debe dar cero."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: para un número negativo en n bits se parte de su módulo, se invierten todos los bits y se suma 1. La segunda: después se comprueba el resultado sumándolo con el positivo: la suma debe dar cero."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Sumar 1 antes de invertir los bits. Olvidar el número de bits: el mismo patrón vale distinto en 8 que en 16 bits. Dar por hecho que el acarreo que sale del último bit cuenta en el resultado.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Sumar 1 antes de invertir los bits. Olvidar el número de bits: el mismo patrón vale distinto en 8 que en 16 bits."
 },
 {
 "t": "end",
@@ -491,7 +558,8 @@ window.REELS = [
 "Para un número negativo en n bits se parte de su módulo, se invierten todos los bits y…",
 "Después se comprueba el resultado sumándolo con el positivo: la suma debe dar cero."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para un número negativo en n bits se parte de su módulo, se invierten todos los bits y se suma 1. Después se comprueba el resultado sumándolo con el positivo: la suma debe dar cero. Con esto ya tienes lo importante de escribir −23 en complemento a dos, paso a paso."
 }
 ]
 },
@@ -507,7 +575,8 @@ window.REELS = [
 "text": "BCD: decimal en cuatro bits",
 "sub": "En BCD (decimal codificado en binario) cada cifra decimal se escribe con 4 bits, y solo se usan las combinaciones 0000…",
 "d": 6,
-"cap": "En BCD (decimal codificado en binario) cada cifra decimal se escribe con 4 bits, y solo se usan las combinaciones 0000 a 1001 ."
+"cap": "En BCD (decimal codificado en binario) cada cifra decimal se escribe con 4 bits, y solo se usan las combinaciones 0000 a 1001 .",
+"say": "Vamos con BCD: decimal en cuatro bits. En BCD (decimal codificado en binario) cada cifra decimal se escribe con 4 bits, y solo se usan las combinaciones 0000 a 1001. Así 4 7 10 ​ = 0100 011 1 B C D ​."
 },
 {
 "t": "steps",
@@ -518,14 +587,16 @@ window.REELS = [
 "Es cómodo para mostrar números en displays, pero ocupa más bits y sumar es más difícil."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: en BCD (decimal codificado en binario) cada cifra decimal se escribe con 4 bits, y solo se usan las combinaciones 0000 a 1001. La segunda: así 4 7 10 ​ = 0100 011 1 B C D ​. Y la tercera: es cómodo para mostrar números en displays, pero ocupa más bits y sumar es más difícil."
 },
 {
 "t": "text",
 "head": "✅ Resultado final",
 "body": "✅ Resultado final 1000 001 1 B C D ​ = 83 .",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? ✅ Resultado final 1000 001 1 B C D ​ = 83. Comprobación: 38 + 45 = 83. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -534,7 +605,8 @@ window.REELS = [
 "Así 4 7 10 ​ = 0100 011 1 B C D ​ .",
 "Es cómodo para mostrar números en displays, pero ocupa más bits y sumar es más difícil."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En BCD (decimal codificado en binario) cada cifra decimal se escribe con 4 bits, y solo se usan las combinaciones 0000 a 1001. Así 4 7 10 ​ = 0100 011 1 B C D ​. Con esto ya tienes lo importante de BCD: decimal en cuatro bits."
 }
 ]
 },
@@ -550,7 +622,8 @@ window.REELS = [
 "text": "Código Gray y detección de errores",
 "sub": "Gray: una secuencia de códigos donde de uno al siguiente cambia un solo bit .",
 "d": 6,
-"cap": "Gray: una secuencia de códigos donde de uno al siguiente cambia un solo bit ."
+"cap": "Gray: una secuencia de códigos donde de uno al siguiente cambia un solo bit .",
+"say": "Vamos con código Gray y detección de errores. Gray: una secuencia de códigos donde de uno al siguiente cambia un solo bit. Para 3 bits: 000, 001, 011, 010, 110, 111, 101, 100."
 },
 {
 "t": "steps",
@@ -561,7 +634,8 @@ window.REELS = [
 "Se usa en codificadores de posición: si dos bits cambiaran a la vez y uno llegara antes…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: gray: una secuencia de códigos donde de uno al siguiente cambia un solo bit. La segunda: para 3 bits: 000, 001, 011, 010, 110, 111, 101, 100. Y la tercera: se usa en codificadores de posición: si dos bits cambiaran a la vez y uno llegara antes, leerías una posición falsa."
 },
 {
 "t": "end",
@@ -570,7 +644,8 @@ window.REELS = [
 "Para 3 bits: 000 , 001 , 011 , 010 , 110 , 111 , 101 , 100 .",
 "Se usa en codificadores de posición: si dos bits cambiaran a la vez y uno llegara antes…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Gray: una secuencia de códigos donde de uno al siguiente cambia un solo bit. Para 3 bits: 000, 001, 011, 010, 110, 111, 101, 100. Con esto ya tienes lo importante de código Gray y detección de errores."
 }
 ]
 },
@@ -586,7 +661,8 @@ window.REELS = [
 "text": "Las operaciones básicas",
 "sub": "Las puertas NAND y NOR son universales: con solo una de ellas puedes construir cualquier circuito.",
 "d": 6,
-"cap": "Las puertas NAND y NOR son universales: con solo una de ellas puedes construir cualquier circuito."
+"cap": "Las puertas NAND y NOR son universales: con solo una de ellas puedes construir cualquier circuito.",
+"say": "Vamos con las operaciones básicas. Las puertas NAND y NOR son universales: con solo una de ellas puedes construir cualquier circuito. Se ha comprobado por código que con NAND se obtienen NOT, AND y OR."
 },
 {
 "t": "steps",
@@ -596,7 +672,8 @@ window.REELS = [
 "Se ha comprobado por código que con NAND se obtienen NOT, AND y OR."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: las puertas NAND y NOR son universales: con solo una de ellas puedes construir cualquier circuito. La segunda: se ha comprobado por código que con NAND se obtienen NOT, AND y OR."
 },
 {
 "t": "end",
@@ -604,7 +681,8 @@ window.REELS = [
 "Las puertas NAND y NOR son universales: con solo una de ellas puedes construir…",
 "Se ha comprobado por código que con NAND se obtienen NOT, AND y OR."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Las puertas NAND y NOR son universales: con solo una de ellas puedes construir cualquier circuito. Se ha comprobado por código que con NAND se obtienen NOT, AND y OR. Con esto ya tienes lo importante de las operaciones básicas."
 }
 ]
 },
@@ -620,7 +698,8 @@ window.REELS = [
 "text": "Formas canónicas",
 "sub": "Un minitérmino es un AND que contiene todas las variables (cada una negada o no) y vale 1 en una sola fila de la tabla.",
 "d": 6,
-"cap": "Un minitérmino es un AND que contiene todas las variables (cada una negada o no) y vale 1 en una sola fila de la tabla."
+"cap": "Un minitérmino es un AND que contiene todas las variables (cada una negada o no) y vale 1 en una sola fila de la tabla.",
+"say": "Vamos con formas canónicas. Un minitérmino es un AND que contiene todas las variables (cada una negada o no) y vale 1 en una sola fila de la tabla. Un maxitérmino es un OR con todas las variables que vale 0 en una sola fila."
 },
 {
 "t": "steps",
@@ -630,7 +709,8 @@ window.REELS = [
 "Producto de maxitérminos ( Π M ): producto (AND) de los maxitérminos de las filas donde f = 0 ."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, suma de minitérminos ( Σ m ): suma (OR) de los minitérminos de las filas donde f = 1. Y por último, producto de maxitérminos ( Π M ): producto (AND) de los maxitérminos de las filas donde f = 0."
 },
 {
 "t": "end",
@@ -639,7 +719,8 @@ window.REELS = [
 "Suma de minitérminos ( Σ m ): suma (OR) de los minitérminos de las filas donde f = 1 .",
 "Producto de maxitérminos ( Π M ): producto (AND) de los maxitérminos de las filas donde…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un minitérmino es un AND que contiene todas las variables (cada una negada o no) y vale 1 en una sola fila de la tabla. Suma de minitérminos ( Σ m ): suma (OR) de los minitérminos de las filas donde f = 1. Con esto ya tienes lo importante de formas canónicas."
 }
 ]
 },
@@ -655,7 +736,8 @@ window.REELS = [
 "text": "Simplificar con mapas de Karnaugh",
 "sub": "Un mapa de Karnaugh es la tabla de verdad colocada en una rejilla donde las casillas vecinas difieren en un solo bit…",
 "d": 6,
-"cap": "Un mapa de Karnaugh es la tabla de verdad colocada en una rejilla donde las casillas vecinas difieren en un solo bit (por eso las columnas van en…"
+"cap": "Un mapa de Karnaugh es la tabla de verdad colocada en una rejilla donde las casillas vecinas difieren en un solo bit (por eso las columnas van en…",
+"say": "Vamos con simplificar con mapas de Karnaugh. Un mapa de Karnaugh es la tabla de verdad colocada en una rejilla donde las casillas vecinas difieren en un solo bit (por eso las columnas van en orden Gray: 00, 01, 11, 10). Dos casillas vecinas con un 1 se pueden juntar y desaparece la variable que cambia."
 },
 {
 "t": "steps",
@@ -667,7 +749,16 @@ window.REELS = [
 "Cubre todos los 1 con el mínimo número de grupos. Un 1 puede estar en varios grupos."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, grupos de 1, 2, 4, 8… casillas (potencias de 2), rectangulares. Después, cuanto más grandes, mejor: eliminan más variables. Luego, el mapa es cíclico : el borde izquierdo es vecino del derecho, y el de arriba del de abajo. Y por último, cubre todos los 1 con el mínimo número de grupos. Un 1 puede estar en varios grupos."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "NOT(A AND B) = (NOT A) OR (NOT B) NOT(A OR B) = (NOT A) AND (NOT B) Permiten transformar una función y convertirla en la forma que se necesita con un tipo de puerta.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? NOT(A AND B) = (NOT A) OR (NOT B) NOT(A OR B) = (NOT A) AND (NOT B) Permiten transformar una función y convertirla en la forma que se necesita con un tipo de puerta. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -676,7 +767,8 @@ window.REELS = [
 "Grupos de 1, 2, 4, 8… casillas (potencias de 2), rectangulares.",
 "Cuanto más grandes , mejor: eliminan más variables."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un mapa de Karnaugh es la tabla de verdad colocada en una rejilla donde las casillas vecinas difieren en un solo bit (por eso las columnas van en orden Gray: 00, 01, 11, 10). Grupos de 1, 2, 4, 8… casillas (potencias de 2), rectangulares. Con esto ya tienes lo importante de simplificar con mapas de Karnaugh."
 }
 ]
 },
@@ -692,7 +784,8 @@ window.REELS = [
 "text": "Puertas y tablas de verdad",
 "sub": "Una función lógica asigna una salida a cada combinación de entradas.",
 "d": 6,
-"cap": "La tabla de verdad recoge todas las combinaciones."
+"cap": "La tabla de verdad recoge todas las combinaciones.",
+"say": "Vamos con puertas y tablas de verdad. Una función lógica asigna una salida a cada combinación de entradas. La tabla de verdad recoge todas las combinaciones."
 },
 {
 "t": "steps",
@@ -703,14 +796,16 @@ window.REELS = [
 "NOT : invierte. NAND y NOR son las negadas de AND y OR: con ellas se construye cualquier…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, AND : 1 solo si todas las entradas son 1. Después, OR : 1 si alguna entrada es 1. Y por último, NOT : invierte. NAND y NOR son las negadas de AND y OR: con ellas se construye cualquier función."
 },
 {
 "t": "text",
 "head": "Leyes de De Morgan",
 "body": "NOT(A AND B) = (NOT A) OR (NOT B) NOT(A OR B) = (NOT A) AND (NOT B) Permiten transformar una función y convertirla en la forma que se necesita con un tipo de puerta.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? NOT(A AND B) = (NOT A) OR (NOT B) NOT(A OR B) = (NOT A) AND (NOT B) Permiten transformar una función y convertirla en la forma que se necesita con un tipo de puerta. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -719,7 +814,8 @@ window.REELS = [
 "AND : 1 solo si todas las entradas son 1.",
 "OR : 1 si alguna entrada es 1."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una función lógica asigna una salida a cada combinación de entradas. AND : 1 solo si todas las entradas son 1. Con esto ya tienes lo importante de puertas y tablas de verdad."
 }
 ]
 },
@@ -735,7 +831,8 @@ window.REELS = [
 "text": "Formas canónicas y Karnaugh",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con formas canónicas y Karnaugh."
 },
 {
 "t": "steps",
@@ -746,14 +843,16 @@ window.REELS = [
 "Karnaugh : tabla donde las casillas adyacentes difieren en un bit. Se agrupan unos en…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, suma de productos (SOP): suma de minitérminos, donde cada término es un AND con todas las variables. Después, producto de sumas (POS): producto de maxitérminos. Y por último, karnaugh : tabla donde las casillas adyacentes difieren en un bit. Se agrupan unos en potencias de 2 para simplificar."
 },
 {
 "t": "text",
 "head": "Cuidado",
 "body": "Los grupos de Karnaugh deben ser rectangulares y de tamaño potencia de 2. Un grupo más grande da un término más sencillo.",
 "d": 9,
-"cap": "Es de los errores que más puntos cuestan."
+"cap": "Es de los errores que más puntos cuestan.",
+"say": "Ojo, porque aquí es donde más se falla. Los grupos de Karnaugh deben ser rectangulares y de tamaño potencia de 2. Un grupo más grande da un término más sencillo."
 },
 {
 "t": "end",
@@ -762,7 +861,8 @@ window.REELS = [
 "Producto de sumas (POS): producto de maxitérminos.",
 "Karnaugh : tabla donde las casillas adyacentes difieren en un bit. Se agrupan unos en…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Suma de productos (SOP): suma de minitérminos, donde cada término es un AND con todas las variables. Producto de sumas (POS): producto de maxitérminos. Con esto ya tienes lo importante de formas canónicas y Karnaugh."
 }
 ]
 },
@@ -778,7 +878,8 @@ window.REELS = [
 "text": "Niveles lógicos y margen de ruido",
 "sub": "Un 0 o un 1 es un rango de tensión.",
 "d": 6,
-"cap": "Un 0 o un 1 es un rango de tensión."
+"cap": "Un 0 o un 1 es un rango de tensión.",
+"say": "Vamos con niveles lógicos y margen de ruido. Un 0 o un 1 es un rango de tensión. La salida de una puerta alimenta la entrada de la siguiente."
 },
 {
 "t": "steps",
@@ -789,7 +890,16 @@ window.REELS = [
 "Para que funcione, lo que garantiza la salida debe cumplir lo que exige la entrada."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un 0 o un 1 es un rango de tensión. La segunda: la salida de una puerta alimenta la entrada de la siguiente. Y la tercera: para que funcione, lo que garantiza la salida debe cumplir lo que exige la entrada."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "Toda puerta tarda un tiempo en responder a un cambio de entrada.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Toda puerta tarda un tiempo en responder a un cambio de entrada. Ese retardo de propagación limita la velocidad del circuito y puede producir «glitches» (pulsos espurios) en circuitos combinacionales. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -798,7 +908,8 @@ window.REELS = [
 "La salida de una puerta alimenta la entrada de la siguiente.",
 "Para que funcione, lo que garantiza la salida debe cumplir lo que exige la entrada."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un 0 o un 1 es un rango de tensión. La salida de una puerta alimenta la entrada de la siguiente. Con esto ya tienes lo importante de niveles lógicos y margen de ruido."
 }
 ]
 },
@@ -814,7 +925,8 @@ window.REELS = [
 "text": "Familias lógicas",
 "sub": "Una familia lógica es un conjunto de puertas fabricadas con la misma tecnología.",
 "d": 6,
-"cap": "Se caracteriza por sus niveles de tensión, su velocidad, su consumo y su capacidad de salida."
+"cap": "Se caracteriza por sus niveles de tensión, su velocidad, su consumo y su capacidad de salida.",
+"say": "Vamos con familias lógicas. Una familia lógica es un conjunto de puertas fabricadas con la misma tecnología. Se caracteriza por sus niveles de tensión, su velocidad, su consumo y su capacidad de salida."
 },
 {
 "t": "steps",
@@ -825,14 +937,16 @@ window.REELS = [
 "Fan-out : número de entradas que una salida puede alimentar."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, TTL : bipolar, rápida, consumo medio. Después, CMOS : consumo muy bajo en reposo, muy usada en circuitos actuales. Y por último, fan-out : número de entradas que una salida puede alimentar."
 },
 {
 "t": "text",
 "head": "Tiempo de propagación",
 "body": "Toda puerta tarda un tiempo en responder a un cambio de entrada.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Toda puerta tarda un tiempo en responder a un cambio de entrada. Ese retardo de propagación limita la velocidad del circuito y puede producir «glitches» (pulsos espurios) en circuitos combinacionales. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -841,7 +955,8 @@ window.REELS = [
 "TTL : bipolar, rápida, consumo medio.",
 "CMOS : consumo muy bajo en reposo, muy usada en circuitos actuales."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una familia lógica es un conjunto de puertas fabricadas con la misma tecnología. TTL : bipolar, rápida, consumo medio. Con esto ya tienes lo importante de familias lógicas."
 }
 ]
 },
@@ -857,7 +972,8 @@ window.REELS = [
 "text": "Circuitos combinacionales",
 "sub": "La salida depende solo de las entradas actuales.",
 "d": 6,
-"cap": "La salida depende solo de las entradas actuales."
+"cap": "La salida depende solo de las entradas actuales.",
+"say": "Vamos con circuitos combinacionales. La salida depende solo de las entradas actuales. Ejemplos: sumadores, multiplexores, codificadores y decodificadores."
 },
 {
 "t": "steps",
@@ -868,7 +984,8 @@ window.REELS = [
 "Se diseñan con las mismas técnicas de tablas y simplificación."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la salida depende solo de las entradas actuales. La segunda: ejemplos: sumadores, multiplexores, codificadores y decodificadores. Y la tercera: se diseñan con las mismas técnicas de tablas y simplificación."
 },
 {
 "t": "end",
@@ -877,7 +994,8 @@ window.REELS = [
 "Ejemplos: sumadores, multiplexores, codificadores y decodificadores.",
 "Se diseñan con las mismas técnicas de tablas y simplificación."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La salida depende solo de las entradas actuales. Ejemplos: sumadores, multiplexores, codificadores y decodificadores. Con esto ya tienes lo importante de circuitos combinacionales."
 }
 ]
 },
@@ -893,7 +1011,8 @@ window.REELS = [
 "text": "Fan-out: cuántas puertas puede mover una salida",
 "sub": "Cada entrada absorbe o suministra algo de corriente.",
 "d": 6,
-"cap": "Cada entrada absorbe o suministra algo de corriente."
+"cap": "Cada entrada absorbe o suministra algo de corriente.",
+"say": "Vamos con fan-out: cuántas puertas puede mover una salida. Cada entrada absorbe o suministra algo de corriente. Una salida solo puede dar una corriente máxima."
 },
 {
 "t": "steps",
@@ -904,7 +1023,8 @@ window.REELS = [
 "El fan-out es el número de entradas que una salida puede alimentar sin salirse de los niveles…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: cada entrada absorbe o suministra algo de corriente. La segunda: una salida solo puede dar una corriente máxima. Y la tercera: el fan-out es el número de entradas que una salida puede alimentar sin salirse de los niveles garantizados."
 },
 {
 "t": "end",
@@ -913,7 +1033,8 @@ window.REELS = [
 "Una salida solo puede dar una corriente máxima.",
 "El fan-out es el número de entradas que una salida puede alimentar sin salirse de los…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Cada entrada absorbe o suministra algo de corriente. Una salida solo puede dar una corriente máxima. Con esto ya tienes lo importante de fan-out: cuántas puertas puede mover una salida."
 }
 ]
 },
@@ -929,7 +1050,8 @@ window.REELS = [
 "text": "Retardo y potencia",
 "sub": "Con C = 20 pF, V D D ​ = 5 V y f = 1 MHz: P = 20 ⋅ 1 0 − 12 ⋅ 25 ⋅ 1 0 6 = 0 , 5 mW.",
 "d": 6,
-"cap": "Con C = 20 pF, V D D ​ = 5 V y f = 1 MHz: P = 20 ⋅ 1 0 − 12 ⋅ 25 ⋅ 1 0 6 = 0 , 5 mW."
+"cap": "Con C = 20 pF, V D D ​ = 5 V y f = 1 MHz: P = 20 ⋅ 1 0 − 12 ⋅ 25 ⋅ 1 0 6 = 0 , 5 mW.",
+"say": "Vamos con retardo y potencia. Con C = 20 pF, V D D ​ = 5 V y f = 1 MHz: P = 20 ⋅ 1 0 − 12 ⋅ 25 ⋅ 1 0 6 = 0, 5 mW. Doblar la frecuencia dobla la potencia; doblar la tensión la multiplica por cuatro."
 },
 {
 "t": "steps",
@@ -939,7 +1061,8 @@ window.REELS = [
 "Potencia en CMOS: casi no consume en reposo, pero cada conmutación carga y descarga una…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, retardo de propagación t p d ​ : lo que tarda la salida en reaccionar cuando cambia la entrada. En una cadena de puertas, los retardos se suman : 5 puertas de 10 ns dan 50 ns. Y por último, potencia en CMOS: casi no consume en reposo, pero cada conmutación carga y descarga una capacidad:."
 },
 {
 "t": "end",
@@ -948,7 +1071,8 @@ window.REELS = [
 "Retardo de propagación t p d ​ : lo que tarda la salida en reaccionar cuando cambia la…",
 "Potencia en CMOS: casi no consume en reposo, pero cada conmutación carga y descarga una…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Con C = 20 pF, V D D ​ = 5 V y f = 1 MHz: P = 20 ⋅ 1 0 − 12 ⋅ 25 ⋅ 1 0 6 = 0, 5 mW. Retardo de propagación t p d ​ : lo que tarda la salida en reaccionar cuando cambia la entrada. En una cadena de puertas, los retardos se suman : 5 puertas de 10 ns dan 50 ns. Con esto ya tienes lo importante de retardo y potencia."
 }
 ]
 },
@@ -964,7 +1088,8 @@ window.REELS = [
 "text": "Salidas especiales",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con salidas especiales."
 },
 {
 "t": "steps",
@@ -975,7 +1100,8 @@ window.REELS = [
 "Entradas sin conectar: en CMOS una entrada al aire flota y puede oscilar y consumir. Conéctala…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, colector abierto / drenador abierto: la salida solo sabe llevar a 0; para el 1 hace falta una resistencia externa ( pull-up ). Permite conectar varias salidas al mismo cable (AND cableada). Después, tres estados ( tri-state ): la salida puede estar en 0, 1 o alta impedancia (Z, «desconectada»). Permite que muchos dispositivos compartan un bus: solo uno habilita su salida a la vez. Y por último, entradas sin conectar: en CMOS una entrada al aire flota y puede oscilar y consumir. Conéctala siempre a 0 o a 1."
 },
 {
 "t": "end",
@@ -984,7 +1110,8 @@ window.REELS = [
 "Tres estados ( tri-state ): la salida puede estar en 0, 1 o alta impedancia (Z…",
 "Entradas sin conectar: en CMOS una entrada al aire flota y puede oscilar y consumir.…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Colector abierto / drenador abierto: la salida solo sabe llevar a 0; para el 1 hace falta una resistencia externa ( pull-up ). Permite conectar varias salidas al mismo cable (AND cableada). Tres estados ( tri-state ): la salida puede estar en 0, 1 o alta impedancia (Z, «desconectada»). Permite que muchos dispositivos compartan un bus: solo uno habilita su salida a la vez. Con esto ya tienes lo importante de salidas especiales."
 }
 ]
 },
@@ -1000,7 +1127,8 @@ window.REELS = [
 "text": "Sumadores",
 "sub": "Se ha comprobado por código con las 8 combinaciones que da la suma binaria correcta.",
 "d": 6,
-"cap": "Se ha comprobado por código con las 8 combinaciones que da la suma binaria correcta."
+"cap": "Se ha comprobado por código con las 8 combinaciones que da la suma binaria correcta.",
+"say": "Vamos con sumadores. Se ha comprobado por código con las 8 combinaciones que da la suma binaria correcta. Sumador de n bits con acarreo en cascada ( ripple carry ): encadenas n sumadores completos, el C o u t ​ de uno es el C in ​ del siguiente."
 },
 {
 "t": "steps",
@@ -1010,7 +1138,16 @@ window.REELS = [
 "Sumador completo (suma 2 bits y el acarreo de entrada C in ​ ): S = A ⊕ B ⊕ C in ​ y C o u t ​…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, semisumador (suma 2 bits): S = A ⊕ B, C o u t ​ = A ⋅ B. Y por último, sumador completo (suma 2 bits y el acarreo de entrada C in ​ ): S = A ⊕ B ⊕ C in ​ y C o u t ​ = A B + C in ​ ( A ⊕ B )."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "S = A XOR B XOR Cin Cout = (A AND B) OR (Cin AND (A XOR B)) Dos sumadores completos en cascada forman un sumador de 2 bits.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? S = A XOR B XOR Cin Cout = (A AND B) OR (Cin AND (A XOR B)) Dos sumadores completos en cascada forman un sumador de 2 bits. El acarreo se propaga de un bloque al siguiente. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1019,7 +1156,8 @@ window.REELS = [
 "Semisumador (suma 2 bits): S = A ⊕ B , C o u t ​ = A ⋅ B .",
 "Sumador completo (suma 2 bits y el acarreo de entrada C in ​ ): S = A ⊕ B ⊕ C in ​ y C…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Se ha comprobado por código con las 8 combinaciones que da la suma binaria correcta. Semisumador (suma 2 bits): S = A ⊕ B, C o u t ​ = A ⋅ B. Con esto ya tienes lo importante de sumadores."
 }
 ]
 },
@@ -1035,7 +1173,8 @@ window.REELS = [
 "text": "Multiplexor y decodificador",
 "sub": "Con un multiplexor se implementa cualquier función lógica conectando las entradas a 0, 1 o a variables.",
 "d": 6,
-"cap": "Con un multiplexor se implementa cualquier función lógica conectando las entradas a 0, 1 o a variables."
+"cap": "Con un multiplexor se implementa cualquier función lógica conectando las entradas a 0, 1 o a variables.",
+"say": "Vamos con multiplexor y decodificador. Con un multiplexor se implementa cualquier función lógica conectando las entradas a 0, 1 o a variables."
 },
 {
 "t": "steps",
@@ -1045,14 +1184,16 @@ window.REELS = [
 "Decodificador (n entradas, 2^n salidas): activa una salida según el código de entrada."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, multiplexor (2^n entradas, n bits de selección, una salida): deja pasar una entrada. Y por último, decodificador (n entradas, 2^n salidas): activa una salida según el código de entrada."
 },
 {
 "t": "text",
 "head": "Sumador completo",
 "body": "S = A XOR B XOR Cin Cout = (A AND B) OR (Cin AND (A XOR B)) Dos sumadores completos en cascada forman un sumador de 2 bits.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? S = A XOR B XOR Cin Cout = (A AND B) OR (Cin AND (A XOR B)) Dos sumadores completos en cascada forman un sumador de 2 bits. El acarreo se propaga de un bloque al siguiente. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1061,7 +1202,8 @@ window.REELS = [
 "Multiplexor (2^n entradas, n bits de selección, una salida): deja pasar una entrada.",
 "Decodificador (n entradas, 2^n salidas): activa una salida según el código de entrada."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Con un multiplexor se implementa cualquier función lógica conectando las entradas a 0, 1 o a variables. Multiplexor (2^n entradas, n bits de selección, una salida): deja pasar una entrada. Con esto ya tienes lo importante de multiplexor y decodificador."
 }
 ]
 },
@@ -1077,7 +1219,8 @@ window.REELS = [
 "text": "Comparadores",
 "sub": "Un comparador de 1 bit da tres salidas: A > B = A B , A = B = A ⊕ B ​ y A < B = A B .",
 "d": 6,
-"cap": "Un comparador de 1 bit da tres salidas: A > B = A B , A = B = A ⊕ B ​ y A < B = A B ."
+"cap": "Un comparador de 1 bit da tres salidas: A > B = A B , A = B = A ⊕ B ​ y A < B = A B .",
+"say": "Vamos con comparadores. Un comparador de 1 bit da tres salidas: A > B = A B, A = B = A ⊕ B ​ y A < B = A B. Para n bits se compara de más a menos significativo : manda el primer bit que difiere."
 },
 {
 "t": "steps",
@@ -1088,7 +1231,8 @@ window.REELS = [
 "Los circuitos integrados tienen entradas de cascada para unir varios."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un comparador de 1 bit da tres salidas: A > B = A B, A = B = A ⊕ B ​ y A < B = A B. La segunda: para n bits se compara de más a menos significativo : manda el primer bit que difiere. Y la tercera: los circuitos integrados tienen entradas de cascada para unir varios."
 },
 {
 "t": "end",
@@ -1097,7 +1241,8 @@ window.REELS = [
 "Para n bits se compara de más a menos significativo : manda el primer bit que difiere.",
 "Los circuitos integrados tienen entradas de cascada para unir varios."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un comparador de 1 bit da tres salidas: A > B = A B, A = B = A ⊕ B ​ y A < B = A B. Para n bits se compara de más a menos significativo : manda el primer bit que difiere. Con esto ya tienes lo importante de comparadores."
 }
 ]
 },
@@ -1113,7 +1258,8 @@ window.REELS = [
 "text": "Multiplexores",
 "sub": "Un multiplexor (MUX) de 2 k a 1 tiene 2 k entradas de datos, k entradas de selección y una salida: copia a la salida la…",
 "d": 6,
-"cap": "Un multiplexor (MUX) de 2 k a 1 tiene 2 k entradas de datos, k entradas de selección y una salida: copia a la salida la entrada que indica el número…"
+"cap": "Un multiplexor (MUX) de 2 k a 1 tiene 2 k entradas de datos, k entradas de selección y una salida: copia a la salida la entrada que indica el número…",
+"say": "Vamos con multiplexores. Un multiplexor (MUX) de 2 k a 1 tiene 2 k entradas de datos, k entradas de selección y una salida: copia a la salida la entrada que indica el número de selección. Truco de examen: implementar una función con un MUX."
 },
 {
 "t": "steps",
@@ -1124,14 +1270,16 @@ window.REELS = [
 "Truco de examen: implementar una función con un MUX."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un multiplexor (MUX) de 2 k a 1 tiene 2 k entradas de datos, k entradas de selección y una salida: copia a la salida la entrada que indica el número de selección. La segunda: es un «selector de vía». Y la tercera: truco de examen: implementar una función con un MUX."
 },
 {
 "t": "text",
 "head": "✅ Resultado final",
 "body": "✅ Resultado final Y = MUX ( A , B ; C , C , C , C ) .",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? ✅ Resultado final Y = MUX ( A, B; C, C, C, C ). Comprobado con las 8 combinaciones. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1140,7 +1288,8 @@ window.REELS = [
 "Es un «selector de vía».",
 "Truco de examen: implementar una función con un MUX."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un multiplexor (MUX) de 2 k a 1 tiene 2 k entradas de datos, k entradas de selección y una salida: copia a la salida la entrada que indica el número de selección. Es un «selector de vía». Con esto ya tienes lo importante de multiplexores."
 }
 ]
 },
@@ -1156,7 +1305,8 @@ window.REELS = [
 "text": "Decodificadores y codificadores",
 "sub": "Ampliar: con decodificadores 2:4 puedes montar uno de 4:16 en árbol: uno de 2:4 habilita a cuatro más.",
 "d": 6,
-"cap": "Ampliar: con decodificadores 2:4 puedes montar uno de 4:16 en árbol: uno de 2:4 habilita a cuatro más."
+"cap": "Ampliar: con decodificadores 2:4 puedes montar uno de 4:16 en árbol: uno de 2:4 habilita a cuatro más.",
+"say": "Vamos con decodificadores y codificadores. Ampliar: con decodificadores 2:4 puedes montar uno de 4:16 en árbol: uno de 2:4 habilita a cuatro más."
 },
 {
 "t": "steps",
@@ -1166,7 +1316,8 @@ window.REELS = [
 "Codificador: hace lo inverso: de 2 k líneas, activa el código de la línea activa. El…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, decodificador k a 2 k : activa una salida según el número de entrada. Cada salida es un minitérmino de las entradas. Por eso con un decodificador y una puerta OR puedes implementar cualquier función: juntas las salidas de los minitérminos que valen 1. Tiene entrada de habilitación ( enable ). Y por último, codificador: hace lo inverso: de 2 k líneas, activa el código de la línea activa. El codificador de prioridad decide cuando hay varias líneas a 1: gana la de mayor índice. Para las entradas 0110 da 2 y para 1010 da 3."
 },
 {
 "t": "end",
@@ -1175,7 +1326,8 @@ window.REELS = [
 "Decodificador k a 2 k : activa una salida según el número de entrada. Cada salida es un…",
 "Codificador: hace lo inverso: de 2 k líneas, activa el código de la línea activa. El…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Ampliar: con decodificadores 2:4 puedes montar uno de 4:16 en árbol: uno de 2:4 habilita a cuatro más. Con esto ya tienes lo importante de decodificadores y codificadores."
 }
 ]
 },
@@ -1191,7 +1343,8 @@ window.REELS = [
 "text": "Display de 7 segmentos",
 "sub": "Un display tiene 7 LED (a a g).",
 "d": 6,
-"cap": "Un display tiene 7 LED (a a g)."
+"cap": "Un display tiene 7 LED (a a g).",
+"say": "Vamos con display de 7 segmentos. Un display tiene 7 LED (a a g). Un decodificador BCD a 7 segmentos recibe 4 bits (cifra de 0 a 9) y da 7 salidas."
 },
 {
 "t": "steps",
@@ -1202,7 +1355,8 @@ window.REELS = [
 "Las combinaciones 1010 a 1111 no existen en BCD: son indiferentes , y se aprovechan para…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un display tiene 7 LED (a a g). La segunda: un decodificador BCD a 7 segmentos recibe 4 bits (cifra de 0 a 9) y da 7 salidas. Y la tercera: las combinaciones 1010 a 1111 no existen en BCD: son indiferentes, y se aprovechan para simplificar."
 },
 {
 "t": "end",
@@ -1211,7 +1365,8 @@ window.REELS = [
 "Un decodificador BCD a 7 segmentos recibe 4 bits (cifra de 0 a 9) y da 7 salidas.",
 "Las combinaciones 1010 a 1111 no existen en BCD: son indiferentes , y se aprovechan…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un display tiene 7 LED (a a g). Un decodificador BCD a 7 segmentos recibe 4 bits (cifra de 0 a 9) y da 7 salidas. Con esto ya tienes lo importante de display de 7 segmentos."
 }
 ]
 },
@@ -1227,7 +1382,8 @@ window.REELS = [
 "text": "Latch frente a flip-flop",
 "sub": "Usa flip-flops para diseñar secuenciales síncronos.",
 "d": 6,
-"cap": "Usa flip-flops para diseñar secuenciales síncronos."
+"cap": "Usa flip-flops para diseñar secuenciales síncronos.",
+"say": "Vamos con latch frente a flip-flop. Usa flip-flops para diseñar secuenciales síncronos. Los latches dan problemas de temporización."
 },
 {
 "t": "steps",
@@ -1237,7 +1393,8 @@ window.REELS = [
 "Flip-flop disparado por flanco: muestrea las entradas solo en el flanco y mantiene la salida…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, latch (cerrojo): es transparente mientras el reloj (o enable ) está activo: la salida sigue a la entrada todo ese tiempo. Y por último, flip-flop disparado por flanco: muestrea las entradas solo en el flanco y mantiene la salida el resto del ciclo."
 },
 {
 "t": "end",
@@ -1246,7 +1403,8 @@ window.REELS = [
 "Latch (cerrojo): es transparente mientras el reloj (o enable ) está activo: la salida…",
 "Flip-flop disparado por flanco: muestrea las entradas solo en el flanco y mantiene la…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Usa flip-flops para diseñar secuenciales síncronos. Latch (cerrojo): es transparente mientras el reloj (o enable ) está activo: la salida sigue a la entrada todo ese tiempo. Con esto ya tienes lo importante de latch frente a flip-flop."
 }
 ]
 },
@@ -1262,7 +1420,8 @@ window.REELS = [
 "text": "Los cuatro tipos y sus tablas",
 "sub": "Q es el estado actual y Q + el estado después del flanco.",
 "d": 6,
-"cap": "Q es el estado actual y Q + el estado después del flanco."
+"cap": "Q es el estado actual y Q + el estado después del flanco.",
+"say": "Vamos con los cuatro tipos y sus tablas. Q es el estado actual y Q + el estado después del flanco. Se ha comprobado por código que la tabla del JK, la del D y la del T cumplen estas ecuaciones para todas las combinaciones."
 },
 {
 "t": "steps",
@@ -1272,7 +1431,8 @@ window.REELS = [
 "Se ha comprobado por código que la tabla del JK, la del D y la del T cumplen estas ecuaciones…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: Q es el estado actual y Q + el estado después del flanco. La segunda: se ha comprobado por código que la tabla del JK, la del D y la del T cumplen estas ecuaciones para todas las combinaciones."
 },
 {
 "t": "end",
@@ -1280,7 +1440,8 @@ window.REELS = [
 "Q es el estado actual y Q + el estado después del flanco.",
 "Se ha comprobado por código que la tabla del JK, la del D y la del T cumplen estas…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Q es el estado actual y Q + el estado después del flanco. Se ha comprobado por código que la tabla del JK, la del D y la del T cumplen estas ecuaciones para todas las combinaciones. Con esto ya tienes lo importante de los cuatro tipos y sus tablas."
 }
 ]
 },
@@ -1296,7 +1457,8 @@ window.REELS = [
 "text": "Tabla de excitación: lo que necesitas para diseñar",
 "sub": "La tabla característica dice «con estas entradas, ¿qué pasa?».",
 "d": 6,
-"cap": "La tabla característica dice «con estas entradas, ¿qué pasa?»."
+"cap": "La tabla característica dice «con estas entradas, ¿qué pasa?».",
+"say": "Vamos con tabla de excitación: lo que necesitas para diseñar. La tabla característica dice «con estas entradas, ¿qué pasa?». Al diseñar preguntas lo contrario: «quiero pasar de Q a Q +, ¿qué entradas pongo?»."
 },
 {
 "t": "steps",
@@ -1307,7 +1469,8 @@ window.REELS = [
 "El JK tiene muchos indiferentes (X) : eso suele dar ecuaciones más simples que con D, a costa…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la tabla característica dice «con estas entradas, ¿qué pasa?». La segunda: al diseñar preguntas lo contrario: «quiero pasar de Q a Q +, ¿qué entradas pongo?». Y la tercera: el JK tiene muchos indiferentes (X) : eso suele dar ecuaciones más simples que con D, a costa de dos entradas por biestable."
 },
 {
 "t": "end",
@@ -1316,7 +1479,8 @@ window.REELS = [
 "Al diseñar preguntas lo contrario: «quiero pasar de Q a Q + , ¿qué entradas pongo?».",
 "El JK tiene muchos indiferentes (X) : eso suele dar ecuaciones más simples que con D, a…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La tabla característica dice «con estas entradas, ¿qué pasa?». Al diseñar preguntas lo contrario: «quiero pasar de Q a Q +, ¿qué entradas pongo?». Con esto ya tienes lo importante de tabla de excitación: lo que necesitas para diseñar."
 }
 ]
 },
@@ -1332,7 +1496,8 @@ window.REELS = [
 "text": "Biestables como divisores de frecuencia",
 "sub": "Un JK con J = K = 1 (o un T con T = 1 , o un D con D = Q ​ ) conmuta en cada flanco : la salida cambia cada ciclo, así…",
 "d": 6,
-"cap": "Un JK con J = K = 1 (o un T con T = 1 , o un D con D = Q ​ ) conmuta en cada flanco : la salida cambia cada ciclo, así que su frecuencia es la mitad…"
+"cap": "Un JK con J = K = 1 (o un T con T = 1 , o un D con D = Q ​ ) conmuta en cada flanco : la salida cambia cada ciclo, así que su frecuencia es la mitad…",
+"say": "Vamos con biestables como divisores de frecuencia. Un JK con J = K = 1 (o un T con T = 1, o un D con D = Q ​ ) conmuta en cada flanco : la salida cambia cada ciclo, así que su frecuencia es la mitad de la del reloj. Encadenar n así da una división por 2 n."
 },
 {
 "t": "steps",
@@ -1343,7 +1508,8 @@ window.REELS = [
 "Es la base de los contadores."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un JK con J = K = 1 (o un T con T = 1, o un D con D = Q ​ ) conmuta en cada flanco : la salida cambia cada ciclo, así que su frecuencia es la mitad de la del reloj. La segunda: encadenar n así da una división por 2 n. Y la tercera: es la base de los contadores."
 },
 {
 "t": "end",
@@ -1352,7 +1518,8 @@ window.REELS = [
 "Encadenar n así da una división por 2 n .",
 "Es la base de los contadores."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un JK con J = K = 1 (o un T con T = 1, o un D con D = Q ​ ) conmuta en cada flanco : la salida cambia cada ciclo, así que su frecuencia es la mitad de la del reloj. Encadenar n así da una división por 2 n. Con esto ya tienes lo importante de biestables como divisores de frecuencia."
 }
 ]
 },
@@ -1368,7 +1535,8 @@ window.REELS = [
 "text": "Temporización",
 "sub": "Si no se respetan, el biestable cae en un estado metaestable (ni 0 ni 1, durante un tiempo impredecible).",
 "d": 6,
-"cap": "Si no se respetan, el biestable cae en un estado metaestable (ni 0 ni 1, durante un tiempo impredecible)."
+"cap": "Si no se respetan, el biestable cae en un estado metaestable (ni 0 ni 1, durante un tiempo impredecible).",
+"say": "Vamos con temporización. Si no se respetan, el biestable cae en un estado metaestable (ni 0 ni 1, durante un tiempo impredecible). Por eso las entradas asíncronas (un pulsador) se sincronizan con dos biestables en serie."
 },
 {
 "t": "steps",
@@ -1379,7 +1547,16 @@ window.REELS = [
 "Retardo de salida ( t c q ​ ): tarda un poco en reflejarse la salida tras el flanco."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, tiempo de preparación ( setup, t s u ​ ): la entrada debe estar estable antes del flanco. Después, tiempo de mantenimiento ( hold, t h ​ ): debe seguir estable después del flanco. Y por último, retardo de salida ( t c q ​ ): tarda un poco en reflejarse la salida tras el flanco."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "En un circuito síncrono, todos los biestables cambian con el mismo flanco de reloj.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? En un circuito síncrono, todos los biestables cambian con el mismo flanco de reloj. Es más fácil de diseñar y verificar. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1388,7 +1565,8 @@ window.REELS = [
 "Tiempo de preparación ( setup , t s u ​ ): la entrada debe estar estable antes del…",
 "Tiempo de mantenimiento ( hold , t h ​ ): debe seguir estable después del flanco."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si no se respetan, el biestable cae en un estado metaestable (ni 0 ni 1, durante un tiempo impredecible). Tiempo de preparación ( setup, t s u ​ ): la entrada debe estar estable antes del flanco. Con esto ya tienes lo importante de temporización."
 }
 ]
 },
@@ -1404,7 +1582,8 @@ window.REELS = [
 "text": "Biestables: memoria de un bit",
 "sub": "Un biestable guarda un bit de información.",
 "d": 6,
-"cap": "Su salida se mantiene hasta que una orden la cambia."
+"cap": "Su salida se mantiene hasta que una orden la cambia.",
+"say": "Vamos con biestables: memoria de un bit. Un biestable guarda un bit de información. Su salida se mantiene hasta que una orden la cambia."
 },
 {
 "t": "steps",
@@ -1415,14 +1594,16 @@ window.REELS = [
 "Biestable JK : sin combinación prohibida; con J=K=1 cambia de estado."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, biestable SR : S pone a 1, R pone a 0; la combinación S=R=1 está prohibida. Después, biestable D : copia la entrada D en la salida en el instante del reloj. Es el más usado. Y por último, biestable JK : sin combinación prohibida; con J=K=1 cambia de estado."
 },
 {
 "t": "text",
 "head": "Síncrono frente a asíncrono",
 "body": "En un circuito síncrono, todos los biestables cambian con el mismo flanco de reloj.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? En un circuito síncrono, todos los biestables cambian con el mismo flanco de reloj. Es más fácil de diseñar y verificar. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1431,7 +1612,8 @@ window.REELS = [
 "Biestable SR : S pone a 1, R pone a 0; la combinación S=R=1 está prohibida.",
 "Biestable D : copia la entrada D en la salida en el instante del reloj. Es el más usado."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un biestable guarda un bit de información. Biestable SR : S pone a 1, R pone a 0; la combinación S=R=1 está prohibida. Con esto ya tienes lo importante de biestables: memoria de un bit."
 }
 ]
 },
@@ -1447,7 +1629,8 @@ window.REELS = [
 "text": "Contadores y registros",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con contadores y registros."
 },
 {
 "t": "steps",
@@ -1458,7 +1641,8 @@ window.REELS = [
 "Contador asíncrono : cada biestable dispara al siguiente. Simple, pero con retardos acumulados."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, registro : conjunto de biestables que guarda una palabra completa. Después, contador : cuenta pulsos de reloj. Puede ser binario, de módulo n o en anillo (Johnson). Y por último, contador asíncrono : cada biestable dispara al siguiente. Simple, pero con retardos acumulados."
 },
 {
 "t": "end",
@@ -1467,7 +1651,8 @@ window.REELS = [
 "Contador : cuenta pulsos de reloj. Puede ser binario, de módulo n o en anillo (Johnson).",
 "Contador asíncrono : cada biestable dispara al siguiente. Simple, pero con retardos…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Registro : conjunto de biestables que guarda una palabra completa. Contador : cuenta pulsos de reloj. Puede ser binario, de módulo n o en anillo (Johnson). Con esto ya tienes lo importante de contadores y registros."
 }
 ]
 },
@@ -1483,7 +1668,8 @@ window.REELS = [
 "text": "Memorias",
 "sub": "Una memoria RAM guarda datos con direcciones; una ROM guarda datos fijos.",
 "d": 6,
-"cap": "Una memoria RAM guarda datos con direcciones; una ROM guarda datos fijos."
+"cap": "Una memoria RAM guarda datos con direcciones; una ROM guarda datos fijos.",
+"say": "Vamos con memorias. Una memoria RAM guarda datos con direcciones; una ROM guarda datos fijos. La capacidad es (número de palabras) × (bits por palabra)."
 },
 {
 "t": "steps",
@@ -1494,7 +1680,8 @@ window.REELS = [
 "Con 4 líneas de dirección y 8 bits por palabra, hay 16 palabras de 8 bits: 16 bytes."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una memoria RAM guarda datos con direcciones; una ROM guarda datos fijos. La segunda: la capacidad es (número de palabras) × (bits por palabra). Y la tercera: con 4 líneas de dirección y 8 bits por palabra, hay 16 palabras de 8 bits: 16 bytes."
 },
 {
 "t": "end",
@@ -1503,7 +1690,8 @@ window.REELS = [
 "La capacidad es (número de palabras) × (bits por palabra).",
 "Con 4 líneas de dirección y 8 bits por palabra, hay 16 palabras de 8 bits: 16 bytes."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una memoria RAM guarda datos con direcciones; una ROM guarda datos fijos. La capacidad es (número de palabras) × (bits por palabra). Con esto ya tienes lo importante de memorias."
 }
 ]
 },
@@ -1519,7 +1707,8 @@ window.REELS = [
 "text": "Tamaño y organización",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con tamaño y organización."
 },
 {
 "t": "steps",
@@ -1531,7 +1720,16 @@ window.REELS = [
 "Más largo (más posiciones): pon chips con las líneas altas de dirección pasando por un…"
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, una memoria de 8 K × 8 necesita k = 13 líneas de dirección ( 2 13 = 8192 ). Después, una de 64 K × 16 guarda 64 ⋅ 1024 ⋅ 16 = 1 048 576 bits. Luego, más ancho (más bits por dato): pon chips en paralelo con las mismas direcciones. Y por último, más largo (más posiciones): pon chips con las líneas altas de dirección pasando por un decodificador que habilita un solo chip cada vez."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "Si la entrada cambia durante la ventana de setup o hold, el biestable puede quedar en un estado indeterminado (metaestabilidad).",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Si la entrada cambia durante la ventana de setup o hold, el biestable puede quedar en un estado indeterminado (metaestabilidad). Es un problema real en sistemas con señales asíncronas. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1540,7 +1738,8 @@ window.REELS = [
 "Una de 64 K × 16 guarda 64 ⋅ 1024 ⋅ 16 = 1 048 576 bits.",
 "Más ancho (más bits por dato): pon chips en paralelo con las mismas direcciones."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una memoria de 8 K × 8 necesita k = 13 líneas de dirección ( 2 13 = 8192 ). Una de 64 K × 16 guarda 64 ⋅ 1024 ⋅ 16 = 1 048 576 bits. Con esto ya tienes lo importante de tamaño y organización."
 }
 ]
 },
@@ -1556,7 +1755,8 @@ window.REELS = [
 "text": "Diagramas de tiempos",
 "sub": "Un diagrama de tiempos muestra la evolución de las señales en el tiempo.",
 "d": 6,
-"cap": "Sirve para comprobar que cada biestable recibe su dato con el tiempo de setup y el de hold correctos."
+"cap": "Sirve para comprobar que cada biestable recibe su dato con el tiempo de setup y el de hold correctos.",
+"say": "Vamos con diagramas de tiempos. Un diagrama de tiempos muestra la evolución de las señales en el tiempo. Sirve para comprobar que cada biestable recibe su dato con el tiempo de setup y el de hold correctos."
 },
 {
 "t": "steps",
@@ -1566,14 +1766,16 @@ window.REELS = [
 "Tiempo de hold : el dato debe mantenerse un tiempo después del flanco."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, tiempo de setup : el dato debe estar estable antes del flanco de reloj. Y por último, tiempo de hold : el dato debe mantenerse un tiempo después del flanco."
 },
 {
 "t": "text",
 "head": "Violaciones de setup y hold",
 "body": "Si la entrada cambia durante la ventana de setup o hold, el biestable puede quedar en un estado indeterminado (metaestabilidad).",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Si la entrada cambia durante la ventana de setup o hold, el biestable puede quedar en un estado indeterminado (metaestabilidad). Es un problema real en sistemas con señales asíncronas. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1582,7 +1784,8 @@ window.REELS = [
 "Tiempo de setup : el dato debe estar estable antes del flanco de reloj.",
 "Tiempo de hold : el dato debe mantenerse un tiempo después del flanco."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un diagrama de tiempos muestra la evolución de las señales en el tiempo. Tiempo de setup : el dato debe estar estable antes del flanco de reloj. Con esto ya tienes lo importante de diagramas de tiempos."
 }
 ]
 },
@@ -1598,7 +1801,8 @@ window.REELS = [
 "text": "Contadores síncronos y de módulo",
 "sub": "En un contador síncrono, todos los biestables cambian con el mismo reloj.",
 "d": 6,
-"cap": "En un contador síncrono, todos los biestables cambian con el mismo reloj."
+"cap": "En un contador síncrono, todos los biestables cambian con el mismo reloj.",
+"say": "Vamos con contadores síncronos y de módulo. En un contador síncrono, todos los biestables cambian con el mismo reloj. Un contador de módulo n cuenta de 0 a n−1 y vuelve a cero."
 },
 {
 "t": "steps",
@@ -1609,7 +1813,8 @@ window.REELS = [
 "Se obtiene forzando el reset cuando llega al valor n."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: en un contador síncrono, todos los biestables cambian con el mismo reloj. La segunda: un contador de módulo n cuenta de 0 a n−1 y vuelve a cero. Y la tercera: se obtiene forzando el reset cuando llega al valor n."
 },
 {
 "t": "end",
@@ -1618,7 +1823,8 @@ window.REELS = [
 "Un contador de módulo n cuenta de 0 a n−1 y vuelve a cero.",
 "Se obtiene forzando el reset cuando llega al valor n."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. En un contador síncrono, todos los biestables cambian con el mismo reloj. Un contador de módulo n cuenta de 0 a n−1 y vuelve a cero. Con esto ya tienes lo importante de contadores síncronos y de módulo."
 }
 ]
 },
@@ -1634,7 +1840,8 @@ window.REELS = [
 "text": "La memoria como circuito combinacional",
 "sub": "Una ROM de 2 k palabras de m bits es un circuito de k entradas y m salidas: cada dirección es una fila de la tabla de…",
 "d": 6,
-"cap": "Una ROM de 2 k palabras de m bits es un circuito de k entradas y m salidas: cada dirección es una fila de la tabla de verdad."
+"cap": "Una ROM de 2 k palabras de m bits es un circuito de k entradas y m salidas: cada dirección es una fila de la tabla de verdad.",
+"say": "Vamos con la memoria como circuito combinacional. Una ROM de 2 k palabras de m bits es un circuito de k entradas y m salidas: cada dirección es una fila de la tabla de verdad. Ejemplo: un sumador completo ( C in ​, A, B como dirección) cabe en una ROM de 8 × 2 cuyo contenido es 0, 1, 1, 2, 1, 2, 2, 3 (el número de unos de la dirección, en binario)."
 },
 {
 "t": "steps",
@@ -1644,7 +1851,8 @@ window.REELS = [
 "Ejemplo: un sumador completo ( C in ​ , A , B como dirección) cabe en una ROM de 8 × 2 cuyo…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una ROM de 2 k palabras de m bits es un circuito de k entradas y m salidas: cada dirección es una fila de la tabla de verdad. La segunda: ejemplo: un sumador completo ( C in ​, A, B como dirección) cabe en una ROM de 8 × 2 cuyo contenido es 0, 1, 1, 2, 1, 2, 2, 3 (el número de unos de la dirección, en binario)."
 },
 {
 "t": "end",
@@ -1652,7 +1860,8 @@ window.REELS = [
 "Una ROM de 2 k palabras de m bits es un circuito de k entradas y m salidas: cada…",
 "Ejemplo: un sumador completo ( C in ​ , A , B como dirección) cabe en una ROM de 8 × 2…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una ROM de 2 k palabras de m bits es un circuito de k entradas y m salidas: cada dirección es una fila de la tabla de verdad. Ejemplo: un sumador completo ( C in ​, A, B como dirección) cabe en una ROM de 8 × 2 cuyo contenido es 0, 1, 1, 2, 1, 2, 2, 3 (el número de unos de la dirección, en binario). Con esto ya tienes lo importante de la memoria como circuito combinacional."
 }
 ]
 },
@@ -1668,7 +1877,8 @@ window.REELS = [
 "text": "Lógica programable: PLA, PAL",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con lógica programable: PLA, PAL."
 },
 {
 "t": "steps",
@@ -1679,7 +1889,8 @@ window.REELS = [
 "Ventaja sobre la ROM: una ROM genera todos los minitérminos ( 2 n ), la PLA solo los términos…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, PLA ( programmable logic array ): un plano AND programable genera términos producto y un plano OR programable los suma. Después, PAL: plano AND programable y plano OR fijo. Más barata y rápida. Y por último, ventaja sobre la ROM: una ROM genera todos los minitérminos ( 2 n ), la PLA solo los términos producto simplificados que necesitas. Por eso, si simplificas antes (Karnaugh), cabe mucho más en una PLA."
 },
 {
 "t": "end",
@@ -1688,7 +1899,8 @@ window.REELS = [
 "PAL: plano AND programable y plano OR fijo . Más barata y rápida.",
 "Ventaja sobre la ROM: una ROM genera todos los minitérminos ( 2 n ), la PLA solo los…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. PLA ( programmable logic array ): un plano AND programable genera términos producto y un plano OR programable los suma. PAL: plano AND programable y plano OR fijo. Más barata y rápida. Con esto ya tienes lo importante de lógica programable: PLA, PAL."
 }
 ]
 },
@@ -1704,7 +1916,8 @@ window.REELS = [
 "text": "Contador binario asíncrono ( ripple )",
 "sub": "Es una cadena de biestables T (o JK con J = K = 1 ) donde la salida de cada uno es el reloj del siguiente .",
 "d": 6,
-"cap": "Es una cadena de biestables T (o JK con J = K = 1 ) donde la salida de cada uno es el reloj del siguiente ."
+"cap": "Es una cadena de biestables T (o JK con J = K = 1 ) donde la salida de cada uno es el reloj del siguiente .",
+"say": "Vamos con contador binario asíncrono ( ripple ). Es una cadena de biestables T (o JK con J = K = 1 ) donde la salida de cada uno es el reloj del siguiente. Solo el primero recibe el reloj externo."
 },
 {
 "t": "steps",
@@ -1714,7 +1927,8 @@ window.REELS = [
 "Inconveniente: los cambios se propagan en cadena (de ahí ripple ). Un contador de 4 bits con t…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, ventaja: muy simple. Y por último, inconveniente: los cambios se propagan en cadena (de ahí ripple ). Un contador de 4 bits con t p d ​ = 12 ns por etapa tarda 4 ⋅ 12 = 48 ns en estabilizarse, así que el reloj máximo es unos 1/48 ns ≈ 20, 8 MHz, y mientras se propaga hay valores intermedios erróneos ( glitches )."
 },
 {
 "t": "end",
@@ -1723,7 +1937,8 @@ window.REELS = [
 "Ventaja: muy simple.",
 "Inconveniente: los cambios se propagan en cadena (de ahí ripple ). Un contador de 4…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Es una cadena de biestables T (o JK con J = K = 1 ) donde la salida de cada uno es el reloj del siguiente. Ventaja: muy simple. Con esto ya tienes lo importante de contador binario asíncrono ( ripple )."
 }
 ]
 },
@@ -1739,7 +1954,8 @@ window.REELS = [
 "text": "Contador síncrono",
 "sub": "Todos los biestables comparten el mismo reloj.",
 "d": 6,
-"cap": "Todos los biestables comparten el mismo reloj."
+"cap": "Todos los biestables comparten el mismo reloj.",
+"say": "Vamos con contador síncrono. Todos los biestables comparten el mismo reloj. Es más rápido (no hay propagación en cadena) y no tiene glitches."
 },
 {
 "t": "steps",
@@ -1750,7 +1966,8 @@ window.REELS = [
 "Se ha comprobado por código que con T 0 ​ = 1 , T 1 ​ = Q 0 ​ , T 2 ​ = Q 1 ​ Q 0 ​ la…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: todos los biestables comparten el mismo reloj. La segunda: es más rápido (no hay propagación en cadena) y no tiene glitches. Y la tercera: se ha comprobado por código que con T 0 ​ = 1, T 1 ​ = Q 0 ​, T 2 ​ = Q 1 ​ Q 0 ​ la secuencia de 3 bits es 0, 1, 2, 3, 4, 5, 6, 7, 0, …."
 },
 {
 "t": "end",
@@ -1759,7 +1976,8 @@ window.REELS = [
 "Es más rápido (no hay propagación en cadena) y no tiene glitches.",
 "Se ha comprobado por código que con T 0 ​ = 1 , T 1 ​ = Q 0 ​ , T 2 ​ = Q 1 ​ Q 0 ​ la…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Todos los biestables comparten el mismo reloj. Es más rápido (no hay propagación en cadena) y no tiene glitches. Con esto ya tienes lo importante de contador síncrono."
 }
 ]
 },
@@ -1775,7 +1993,8 @@ window.REELS = [
 "text": "Contadores de módulo distinto de 2 n",
 "sub": "Contador módulo 10 (BCD): 0 → 1 → ⋯ → 9 → 0 .",
 "d": 6,
-"cap": "Contador módulo 10 (BCD): 0 → 1 → ⋯ → 9 → 0 ."
+"cap": "Contador módulo 10 (BCD): 0 → 1 → ⋯ → 9 → 0 .",
+"say": "Vamos con contadores de módulo distinto de 2 n. Contador módulo 10 (BCD): 0 → 1 → ⋯ → 9 → 0. Módulo 12: 0 → ⋯ → 11 → 0 y a 1 MHz la salida más lenta sale a 1 MHz /12 ≈ 83, 33 kHz."
 },
 {
 "t": "steps",
@@ -1786,7 +2005,16 @@ window.REELS = [
 "Diseño directo como autómata ( Tema 10 ): tabla de transiciones y ecuaciones de entrada de los…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, puesta a cero cuando se alcanza N : detecta el estado N con una puerta y activa el reset (asíncrono: el estado N dura un instante y es un glitch; síncrono: el reset actúa en el siguiente flanco). Después, carga paralela: al llegar al último estado, carga el valor inicial. Y por último, diseño directo como autómata ( Tema 10 ): tabla de transiciones y ecuaciones de entrada de los biestables. Es lo que se pide en examen."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "Dibuja el diagrama de estados con las transiciones.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Dibuja el diagrama de estados con las transiciones. Asigna un código binario a cada estado. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1795,7 +2023,8 @@ window.REELS = [
 "Puesta a cero cuando se alcanza N : detecta el estado N con una puerta y activa el…",
 "Carga paralela: al llegar al último estado, carga el valor inicial."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Contador módulo 10 (BCD): 0 → 1 → ⋯ → 9 → 0. Puesta a cero cuando se alcanza N : detecta el estado N con una puerta y activa el reset (asíncrono: el estado N dura un instante y es un glitch; síncrono: el reset actúa en el siguiente flanco). Con esto ya tienes lo importante de contadores de módulo distinto de 2 n."
 }
 ]
 },
@@ -1811,7 +2040,8 @@ window.REELS = [
 "text": "Máquinas de estados",
 "sub": "Una máquina de estados finitos (FSM) tiene un número limitado de estados.",
 "d": 6,
-"cap": "Su salida y su próximo estado dependen del estado actual y de las entradas."
+"cap": "Su salida y su próximo estado dependen del estado actual y de las entradas.",
+"say": "Vamos con máquinas de estados. Una máquina de estados finitos (FSM) tiene un número limitado de estados. Su salida y su próximo estado dependen del estado actual y de las entradas."
 },
 {
 "t": "steps",
@@ -1821,14 +2051,16 @@ window.REELS = [
 "Mealy : la salida depende del estado y de las entradas. Reacciona más rápido, pero es más…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, moore : la salida depende solo del estado. Y por último, mealy : la salida depende del estado y de las entradas. Reacciona más rápido, pero es más difícil de depurar."
 },
 {
 "t": "text",
 "head": "Diseño de una FSM, paso a paso",
 "body": "Dibuja el diagrama de estados con las transiciones.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Dibuja el diagrama de estados con las transiciones. Asigna un código binario a cada estado. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1837,7 +2069,8 @@ window.REELS = [
 "Moore : la salida depende solo del estado.",
 "Mealy : la salida depende del estado y de las entradas. Reacciona más rápido, pero es…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una máquina de estados finitos (FSM) tiene un número limitado de estados. Moore : la salida depende solo del estado. Con esto ya tienes lo importante de máquinas de estados."
 }
 ]
 },
@@ -1853,7 +2086,8 @@ window.REELS = [
 "text": "Estados no usados",
 "sub": "Con n biestables hay 2^n estados, y a menudo se usan menos.",
 "d": 6,
-"cap": "Con n biestables hay 2^n estados, y a menudo se usan menos."
+"cap": "Con n biestables hay 2^n estados, y a menudo se usan menos.",
+"say": "Vamos con estados no usados. Con n biestables hay 2^n estados, y a menudo se usan menos. Los estados sobrantes deben llevar a un estado válido; si no, un fallo puede dejar el circuito fuera de control."
 },
 {
 "t": "steps",
@@ -1863,7 +2097,8 @@ window.REELS = [
 "Los estados sobrantes deben llevar a un estado válido; si no, un fallo puede dejar el circuito…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: con n biestables hay 2^n estados, y a menudo se usan menos. La segunda: los estados sobrantes deben llevar a un estado válido; si no, un fallo puede dejar el circuito fuera de control."
 },
 {
 "t": "end",
@@ -1871,7 +2106,8 @@ window.REELS = [
 "Con n biestables hay 2^n estados, y a menudo se usan menos.",
 "Los estados sobrantes deben llevar a un estado válido; si no, un fallo puede dejar el…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Con n biestables hay 2^n estados, y a menudo se usan menos. Los estados sobrantes deben llevar a un estado válido; si no, un fallo puede dejar el circuito fuera de control. Con esto ya tienes lo importante de estados no usados."
 }
 ]
 },
@@ -1887,7 +2123,8 @@ window.REELS = [
 "text": "Contadores en circuito integrado",
 "sub": "Los contadores comerciales (74x161, 74x163…) incorporan: carga paralela ( LOAD ), puesta a cero ( CLR ), habilitación…",
 "d": 6,
-"cap": "Los contadores comerciales (74x161, 74x163…) incorporan: carga paralela ( LOAD ), puesta a cero ( CLR ), habilitación de cuenta ( ENP, ENT ), sentido…"
+"cap": "Los contadores comerciales (74x161, 74x163…) incorporan: carga paralela ( LOAD ), puesta a cero ( CLR ), habilitación de cuenta ( ENP, ENT ), sentido…",
+"say": "Vamos con contadores en circuito integrado. Los contadores comerciales (74x161, 74x163…) incorporan: carga paralela ( LOAD ), puesta a cero ( CLR ), habilitación de cuenta ( ENP, ENT ), sentido ascendente/descendente ( UP/DOWN ) y una salida de fin de cuenta ( RCO/carry ) para cascadear varios. Lee siempre en la hoja si cada entrada es síncrona o asíncrona y si es activa a nivel bajo."
 },
 {
 "t": "steps",
@@ -1897,7 +2134,8 @@ window.REELS = [
 "Lee siempre en la hoja si cada entrada es síncrona o asíncrona y si es activa a nivel bajo ."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: los contadores comerciales (74x161, 74x163…) incorporan: carga paralela ( LOAD ), puesta a cero ( CLR ), habilitación de cuenta ( ENP, ENT ), sentido ascendente/descendente ( UP/DOWN ) y una salida de fin de cuenta ( RCO/carry ) para cascadear varios. La segunda: lee siempre en la hoja si cada entrada es síncrona o asíncrona y si es activa a nivel bajo."
 },
 {
 "t": "end",
@@ -1905,7 +2143,8 @@ window.REELS = [
 "Los contadores comerciales (74x161, 74x163…) incorporan: carga paralela ( LOAD )…",
 "Lee siempre en la hoja si cada entrada es síncrona o asíncrona y si es activa a nivel…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Lee siempre en la hoja si cada entrada es síncrona o asíncrona y si es activa a nivel bajo. Con esto ya tienes lo importante de contadores en circuito integrado."
 }
 ]
 },
@@ -1921,7 +2160,8 @@ window.REELS = [
 "text": "Cómo funciona",
 "sub": "Cada biestable toma como entrada la salida del anterior: D i ​ = Q i − 1 ​ .",
 "d": 6,
-"cap": "Cada biestable toma como entrada la salida del anterior: D i ​ = Q i − 1 ​ ."
+"cap": "Cada biestable toma como entrada la salida del anterior: D i ​ = Q i − 1 ​ .",
+"say": "Vamos con cómo funciona. Cada biestable toma como entrada la salida del anterior: D i ​ = Q i − 1 ​. En cada flanco, todo se mueve una posición y entra un bit nuevo por un extremo."
 },
 {
 "t": "steps",
@@ -1932,7 +2172,8 @@ window.REELS = [
 "Si metes en serie los bits 1 , 0 , 1 , 1 en un registro de 4 bits, tras 4 flancos tiene 1011…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: cada biestable toma como entrada la salida del anterior: D i ​ = Q i − 1 ​. La segunda: en cada flanco, todo se mueve una posición y entra un bit nuevo por un extremo. Y la tercera: si metes en serie los bits 1, 0, 1, 1 en un registro de 4 bits, tras 4 flancos tiene 1011 en paralelo."
 },
 {
 "t": "end",
@@ -1941,7 +2182,8 @@ window.REELS = [
 "En cada flanco, todo se mueve una posición y entra un bit nuevo por un extremo.",
 "Si metes en serie los bits 1 , 0 , 1 , 1 en un registro de 4 bits, tras 4 flancos tiene…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Cada biestable toma como entrada la salida del anterior: D i ​ = Q i − 1 ​. En cada flanco, todo se mueve una posición y entra un bit nuevo por un extremo. Con esto ya tienes lo importante de cómo funciona."
 }
 ]
 },
@@ -1957,7 +2199,8 @@ window.REELS = [
 "text": "Contadores basados en registros",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con contadores basados en registros."
 },
 {
 "t": "steps",
@@ -1967,7 +2210,16 @@ window.REELS = [
 "Contador Johnson (anillo retorcido): se realimenta la salida negada . Para 4 bits: 0000 , 1000…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, contador en anillo: se realimenta la salida del último en la entrada del primero con un solo 1 circulando: 1000 → 0100 → 0010 → 0001 → 1000. Con n biestables da n estados. Es un decodificador gratis: cada salida es un estado. Y por último, contador Johnson (anillo retorcido): se realimenta la salida negada. Para 4 bits: 0000, 1000, 1100, 1110, 1111, 0111, 0011, 0001. Da 2 n estados y cada transición cambia un solo bit (como un Gray)."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "No todo código VHDL se puede sintetizar en hardware.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? No todo código VHDL se puede sintetizar en hardware. Una asignación sin reloj o un bucle sin límite no tiene equivalente físico. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -1975,7 +2227,8 @@ window.REELS = [
 "Contador en anillo: se realimenta la salida del último en la entrada del primero con un…",
 "Contador Johnson (anillo retorcido): se realimenta la salida negada . Para 4 bits: 0000…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Con esto ya tienes lo importante de contadores basados en registros."
 }
 ]
 },
@@ -1991,7 +2244,8 @@ window.REELS = [
 "text": "Descripción en lenguaje HDL",
 "sub": "Un lenguaje de descripción hardware (VHDL o Verilog) describe el circuito en texto.",
 "d": 6,
-"cap": "Un compilador lo convierte en la estructura de puertas y biestables."
+"cap": "Un compilador lo convierte en la estructura de puertas y biestables.",
+"say": "Vamos con descripción en lenguaje HDL. Un lenguaje de descripción hardware (VHDL o Verilog) describe el circuito en texto. Un compilador lo convierte en la estructura de puertas y biestables."
 },
 {
 "t": "steps",
@@ -2001,14 +2255,16 @@ window.REELS = [
 "Un proceso con sensibilidad al reloj describe un biestable síncrono."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, se describe el comportamiento (un proceso) o la estructura (instanciar componentes). Y por último, un proceso con sensibilidad al reloj describe un biestable síncrono."
 },
 {
 "t": "text",
 "head": "Cuidado con la síntesis",
 "body": "No todo código VHDL se puede sintetizar en hardware.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? No todo código VHDL se puede sintetizar en hardware. Una asignación sin reloj o un bucle sin límite no tiene equivalente físico. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2017,7 +2273,8 @@ window.REELS = [
 "Se describe el comportamiento (un proceso) o la estructura (instanciar componentes).",
 "Un proceso con sensibilidad al reloj describe un biestable síncrono."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un lenguaje de descripción hardware (VHDL o Verilog) describe el circuito en texto. Se describe el comportamiento (un proceso) o la estructura (instanciar componentes). Con esto ya tienes lo importante de descripción en lenguaje HDL."
 }
 ]
 },
@@ -2033,7 +2290,8 @@ window.REELS = [
 "text": "LFSR: registro con realimentación lineal",
 "sub": "Si se realimenta la entrada con un XOR de algunas salidas, el registro recorre una secuencia pseudoaleatoria.",
 "d": 6,
-"cap": "Si se realimenta la entrada con un XOR de algunas salidas, el registro recorre una secuencia pseudoaleatoria."
+"cap": "Si se realimenta la entrada con un XOR de algunas salidas, el registro recorre una secuencia pseudoaleatoria.",
+"say": "Vamos con LFSR: registro con realimentación lineal. Si se realimenta la entrada con un XOR de algunas salidas, el registro recorre una secuencia pseudoaleatoria. Con 4 bits y realimentación Q 3 ​ ⊕ Q 2 ​ se recorren los 15 estados no nulos antes de repetir (periodo 2 4 − 1 )."
 },
 {
 "t": "steps",
@@ -2044,7 +2302,8 @@ window.REELS = [
 "Se usa en comunicaciones, cifrado sencillo y generadores de pruebas."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: si se realimenta la entrada con un XOR de algunas salidas, el registro recorre una secuencia pseudoaleatoria. La segunda: con 4 bits y realimentación Q 3 ​ ⊕ Q 2 ​ se recorren los 15 estados no nulos antes de repetir (periodo 2 4 − 1 ). Y la tercera: se usa en comunicaciones, cifrado sencillo y generadores de pruebas."
 },
 {
 "t": "end",
@@ -2053,7 +2312,8 @@ window.REELS = [
 "Con 4 bits y realimentación Q 3 ​ ⊕ Q 2 ​ se recorren los 15 estados no nulos antes de…",
 "Se usa en comunicaciones, cifrado sencillo y generadores de pruebas."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si se realimenta la entrada con un XOR de algunas salidas, el registro recorre una secuencia pseudoaleatoria. Con 4 bits y realimentación Q 3 ​ ⊕ Q 2 ​ se recorren los 15 estados no nulos antes de repetir (periodo 2 4 − 1 ). Con esto ya tienes lo importante de LFSR: registro con realimentación lineal."
 }
 ]
 },
@@ -2069,7 +2329,8 @@ window.REELS = [
 "text": "El método de diseño, paso a paso",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con el método de diseño, paso a paso."
 },
 {
 "t": "steps",
@@ -2081,7 +2342,8 @@ window.REELS = [
 "Codificación de estados: asigna un código binario a cada estado. Afecta al tamaño del circuito."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, entiende el enunciado: qué entradas hay, qué salidas, cuándo se activa cada una. Decide Moore o Mealy. Después, diagrama de estados: un estado por cada «situación que hay que recordar». Para cada estado y cada valor de la entrada, una flecha. Luego, número de biestables: n = ⌈ lo g 2 ​ ( estados )⌉. Y por último, codificación de estados: asigna un código binario a cada estado. Afecta al tamaño del circuito."
 },
 {
 "t": "end",
@@ -2090,7 +2352,8 @@ window.REELS = [
 "Diagrama de estados: un estado por cada «situación que hay que recordar». Para cada…",
 "Número de biestables: n = ⌈ lo g 2 ​ ( estados )⌉ ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Entiende el enunciado: qué entradas hay, qué salidas, cuándo se activa cada una. Decide Moore o Mealy. Diagrama de estados: un estado por cada «situación que hay que recordar». Para cada estado y cada valor de la entrada, una flecha. Con esto ya tienes lo importante de el método de diseño, paso a paso."
 }
 ]
 },
@@ -2106,7 +2369,8 @@ window.REELS = [
 "text": "Ejemplo completo: detector de la secuencia 101 (Mealy)",
 "sub": "Una entrada serie X y una salida Z .",
 "d": 6,
-"cap": "Una entrada serie X y una salida Z ."
+"cap": "Una entrada serie X y una salida Z .",
+"say": "Vamos con ejemplo completo: detector de la secuencia 101 (Mealy). Una entrada serie X y una salida Z. Debe dar Z = 1 cuando los tres últimos bits recibidos sean 1, 0, 1 (las secuencias pueden solaparse: 10101 contiene dos)."
 },
 {
 "t": "steps",
@@ -2116,7 +2380,16 @@ window.REELS = [
 "Debe dar Z = 1 cuando los tres últimos bits recibidos sean 1 , 0 , 1 (las secuencias pueden…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: una entrada serie X y una salida Z. La segunda: debe dar Z = 1 cuando los tres últimos bits recibidos sean 1, 0, 1 (las secuencias pueden solaparse: 10101 contiene dos)."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "Diagrama de estados : muy visual para el diseño.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Diagrama de estados : muy visual para el diseño. Tabla de estados : muy útil para obtener las ecuaciones. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2124,7 +2397,8 @@ window.REELS = [
 "Una entrada serie X y una salida Z .",
 "Debe dar Z = 1 cuando los tres últimos bits recibidos sean 1 , 0 , 1 (las secuencias…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una entrada serie X y una salida Z. Debe dar Z = 1 cuando los tres últimos bits recibidos sean 1, 0, 1 (las secuencias pueden solaparse: 10101 contiene dos). Con esto ya tienes lo importante de ejemplo completo: detector de la secuencia 101 (Mealy)."
 }
 ]
 },
@@ -2140,7 +2414,8 @@ window.REELS = [
 "text": "Autómatas síncronos",
 "sub": "Un autómata síncrono combina biestables y lógica combinacional.",
 "d": 6,
-"cap": "Un autómata síncrono combina biestables y lógica combinacional."
+"cap": "Un autómata síncrono combina biestables y lógica combinacional.",
+"say": "Vamos con autómatas síncronos. Un autómata síncrono combina biestables y lógica combinacional. Los estados cambian en cada flanco de reloj, según las entradas y el estado actual."
 },
 {
 "t": "steps",
@@ -2150,14 +2425,16 @@ window.REELS = [
 "Los estados cambian en cada flanco de reloj, según las entradas y el estado actual."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un autómata síncrono combina biestables y lógica combinacional. La segunda: los estados cambian en cada flanco de reloj, según las entradas y el estado actual."
 },
 {
 "t": "text",
 "head": "Descripciones",
 "body": "Diagrama de estados : muy visual para el diseño.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Diagrama de estados : muy visual para el diseño. Tabla de estados : muy útil para obtener las ecuaciones. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2165,7 +2442,8 @@ window.REELS = [
 "Un autómata síncrono combina biestables y lógica combinacional.",
 "Los estados cambian en cada flanco de reloj, según las entradas y el estado actual."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un autómata síncrono combina biestables y lógica combinacional. Los estados cambian en cada flanco de reloj, según las entradas y el estado actual. Con esto ya tienes lo importante de autómatas síncronos."
 }
 ]
 },
@@ -2181,7 +2459,8 @@ window.REELS = [
 "text": "Análisis: de un circuito a su comportamiento",
 "sub": "Ejemplo de análisis con T: si T 2 ​ = Q 1 ​ ⊕ Q 0 ​ , T 1 ​ = Q 0 ​ y T 0 ​ = Q 2 ​ ​ , desde 000 la secuencia de…",
 "d": 6,
-"cap": "Ejemplo de análisis con T: si T 2 ​ = Q 1 ​ ⊕ Q 0 ​ , T 1 ​ = Q 0 ​ y T 0 ​ = Q 2 ​ ​ , desde 000 la secuencia de estados es 0 , 1 , 6 , 2 , 7 , 5 …"
+"cap": "Ejemplo de análisis con T: si T 2 ​ = Q 1 ​ ⊕ Q 0 ​ , T 1 ​ = Q 0 ​ y T 0 ​ = Q 2 ​ ​ , desde 000 la secuencia de estados es 0 , 1 , 6 , 2 , 7 , 5 …",
+"say": "Vamos con análisis: de un circuito a su comportamiento. Ejemplo de análisis con T: si T 2 ​ = Q 1 ​ ⊕ Q 0 ​, T 1 ​ = Q 0 ​ y T 0 ​ = Q 2 ​ ​, desde 000 la secuencia de estados es 0, 1, 6, 2, 7, 5, 3, 0 (período 7)."
 },
 {
 "t": "steps",
@@ -2193,7 +2472,8 @@ window.REELS = [
 "Con una secuencia de entradas, dibuja el cronograma ."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, escribe las ecuaciones de entrada de los biestables y de la salida a partir del circuito. Después, construye la tabla de transiciones con la tabla característica del biestable. Luego, dibuja el diagrama de estados. Y por último, con una secuencia de entradas, dibuja el cronograma."
 },
 {
 "t": "end",
@@ -2202,7 +2482,8 @@ window.REELS = [
 "Escribe las ecuaciones de entrada de los biestables y de la salida a partir del…",
 "Construye la tabla de transiciones con la tabla característica del biestable."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Ejemplo de análisis con T: si T 2 ​ = Q 1 ​ ⊕ Q 0 ​, T 1 ​ = Q 0 ​ y T 0 ​ = Q 2 ​ ​, desde 000 la secuencia de estados es 0, 1, 6, 2, 7, 5, 3, 0 (período 7). Escribe las ecuaciones de entrada de los biestables y de la salida a partir del circuito. Con esto ya tienes lo importante de análisis: de un circuito a su comportamiento."
 }
 ]
 },
@@ -2218,7 +2499,8 @@ window.REELS = [
 "text": "Antirrebote y sincronización de entradas",
 "sub": "Un pulsador real rebota unos milisegundos al pulsarse.",
 "d": 6,
-"cap": "Un pulsador real rebota unos milisegundos al pulsarse."
+"cap": "Un pulsador real rebota unos milisegundos al pulsarse.",
+"say": "Vamos con antirrebote y sincronización de entradas. Un pulsador real rebota unos milisegundos al pulsarse. Si lo conectas directamente a un contador, cuenta decenas de pulsaciones."
 },
 {
 "t": "steps",
@@ -2229,7 +2511,8 @@ window.REELS = [
 "Soluciones: (a) un filtro : esperar a que la entrada permanezca estable, por ejemplo, 20 ms; a…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: un pulsador real rebota unos milisegundos al pulsarse. La segunda: si lo conectas directamente a un contador, cuenta decenas de pulsaciones. Y la tercera: soluciones: (a) un filtro : esperar a que la entrada permanezca estable, por ejemplo, 20 ms; a 50 MHz son 50 ⋅ 1 0 6 ⋅ 0, 02 = 1 0 6 ciclos, es decir, un contador de 20 bits."
 },
 {
 "t": "end",
@@ -2238,7 +2521,8 @@ window.REELS = [
 "Si lo conectas directamente a un contador, cuenta decenas de pulsaciones.",
 "Soluciones: (a) un filtro : esperar a que la entrada permanezca estable, por ejemplo…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un pulsador real rebota unos milisegundos al pulsarse. Si lo conectas directamente a un contador, cuenta decenas de pulsaciones. Con esto ya tienes lo importante de antirrebote y sincronización de entradas."
 }
 ]
 },
@@ -2254,7 +2538,8 @@ window.REELS = [
 "text": "Niveles de abstracción",
 "sub": "De más bajo a más alto: transistor → puerta → bloque MSI (sumador, contador…) → sistema .",
 "d": 6,
-"cap": "De más bajo a más alto: transistor → puerta → bloque MSI (sumador, contador…) → sistema ."
+"cap": "De más bajo a más alto: transistor → puerta → bloque MSI (sumador, contador…) → sistema .",
+"say": "Vamos con niveles de abstracción. De más bajo a más alto: transistor → puerta → bloque MSI (sumador, contador…) → sistema. El diseño jerárquico usa piezas ya hechas y probadas."
 },
 {
 "t": "steps",
@@ -2265,7 +2550,8 @@ window.REELS = [
 "Primero se diseña y simula cada bloque; luego se unen."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: de más bajo a más alto: transistor → puerta → bloque MSI (sumador, contador…) → sistema. La segunda: el diseño jerárquico usa piezas ya hechas y probadas. Y la tercera: primero se diseña y simula cada bloque; luego se unen."
 },
 {
 "t": "end",
@@ -2274,7 +2560,8 @@ window.REELS = [
 "El diseño jerárquico usa piezas ya hechas y probadas.",
 "Primero se diseña y simula cada bloque; luego se unen."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. De más bajo a más alto: transistor → puerta → bloque MSI (sumador, contador…) → sistema. El diseño jerárquico usa piezas ya hechas y probadas. Con esto ya tienes lo importante de niveles de abstracción."
 }
 ]
 },
@@ -2290,7 +2577,8 @@ window.REELS = [
 "text": "Del comportamiento a la estructura",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con del comportamiento a la estructura."
 },
 {
 "t": "steps",
@@ -2302,7 +2590,16 @@ window.REELS = [
 "Implementación: coloca y conecta los recursos de la FPGA."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, descripción (esquemático, diagrama de estados o VHDL). Después, simulación funcional: comprueba que hace lo que debe, sin retardos. Luego, síntesis: la herramienta convierte la descripción en puertas y biestables. Y por último, implementación: coloca y conecta los recursos de la FPGA."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "Q anterior = 0: J=0 mantiene 0 y J=1 pasa a 1.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Q anterior = 0: J=0 mantiene 0 y J=1 pasa a 1. Q anterior = 1: K=0 mantiene 1 y K=1 pasa a 0. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2311,7 +2608,8 @@ window.REELS = [
 "Simulación funcional: comprueba que hace lo que debe , sin retardos.",
 "Síntesis: la herramienta convierte la descripción en puertas y biestables."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Descripción (esquemático, diagrama de estados o VHDL). Simulación funcional: comprueba que hace lo que debe, sin retardos. Con esto ya tienes lo importante de del comportamiento a la estructura."
 }
 ]
 },
@@ -2327,7 +2625,8 @@ window.REELS = [
 "text": "Ecuaciones de excitación",
 "sub": "Para un biestable tipo D, la entrada D es el próximo estado.",
 "d": 6,
-"cap": "Para un biestable tipo D, la entrada D es el próximo estado."
+"cap": "Para un biestable tipo D, la entrada D es el próximo estado.",
+"say": "Vamos con ecuaciones de excitación. Para un biestable tipo D, la entrada D es el próximo estado. Para un JK, se obtienen J y K a partir de la tabla de transición del biestable."
 },
 {
 "t": "steps",
@@ -2338,14 +2637,16 @@ window.REELS = [
 "Implementa con puertas o con HDL."
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, escribe la tabla de transiciones de cada biestable. Después, obtén las ecuaciones de J y K (o D) con Karnaugh. Y por último, implementa con puertas o con HDL."
 },
 {
 "t": "text",
 "head": "Tabla de transición del JK",
 "body": "Q anterior = 0: J=0 mantiene 0 y J=1 pasa a 1.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Q anterior = 0: J=0 mantiene 0 y J=1 pasa a 1. Q anterior = 1: K=0 mantiene 1 y K=1 pasa a 0. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2354,7 +2655,8 @@ window.REELS = [
 "Escribe la tabla de transiciones de cada biestable.",
 "Obtén las ecuaciones de J y K (o D) con Karnaugh."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Para un biestable tipo D, la entrada D es el próximo estado. Escribe la tabla de transiciones de cada biestable. Con esto ya tienes lo importante de ecuaciones de excitación."
 }
 ]
 },
@@ -2370,7 +2672,8 @@ window.REELS = [
 "text": "Qué hay dentro de una FPGA",
 "sub": "Una función de más de 4 variables se reparte entre varias LUT conectadas.",
 "d": 6,
-"cap": "Una función de más de 4 variables se reparte entre varias LUT conectadas."
+"cap": "Una función de más de 4 variables se reparte entre varias LUT conectadas.",
+"say": "Vamos con qué hay dentro de una FPGA. Una función de más de 4 variables se reparte entre varias LUT conectadas."
 },
 {
 "t": "steps",
@@ -2382,7 +2685,8 @@ window.REELS = [
 "Bloques de E/S: adaptan los pines a distintos niveles de tensión."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, CLB / slice (bloque lógico configurable): la unidad básica. Contiene tablas de consulta (LUT) y biestables. Después, LUT de 4 entradas: una memoria de 2 4 = 16 bits. Almacena la tabla de verdad de cualquier función de 4 variables ( 2 16 = 65 536 funciones posibles). Luego, interconexión programable: cables y conmutadores que unen los bloques. Y por último, bloques de E/S: adaptan los pines a distintos niveles de tensión."
 },
 {
 "t": "end",
@@ -2391,7 +2695,8 @@ window.REELS = [
 "CLB / slice (bloque lógico configurable): la unidad básica. Contiene tablas de consulta…",
 "LUT de 4 entradas: una memoria de 2 4 = 16 bits. Almacena la tabla de verdad de…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Una función de más de 4 variables se reparte entre varias LUT conectadas. CLB / slice (bloque lógico configurable): la unidad básica. Contiene tablas de consulta (LUT) y biestables. Con esto ya tienes lo importante de qué hay dentro de una FPGA."
 }
 ]
 },
@@ -2407,7 +2712,8 @@ window.REELS = [
 "text": "Flujo de trabajo en el laboratorio",
 "sub": "La placa Basys tiene una FPGA de Xilinx, interruptores, pulsadores, LEDs, displays de 7 segmentos y un reloj de 50 MHz .",
 "d": 6,
-"cap": "La placa Basys tiene una FPGA de Xilinx, interruptores, pulsadores, LEDs, displays de 7 segmentos y un reloj de 50 MHz ."
+"cap": "La placa Basys tiene una FPGA de Xilinx, interruptores, pulsadores, LEDs, displays de 7 segmentos y un reloj de 50 MHz .",
+"say": "Vamos con flujo de trabajo en el laboratorio. La placa Basys tiene una FPGA de Xilinx, interruptores, pulsadores, LEDs, displays de 7 segmentos y un reloj de 50 MHz."
 },
 {
 "t": "steps",
@@ -2419,7 +2725,16 @@ window.REELS = [
 "Asignas pines (fichero de restricciones) a interruptores, LEDs, displays y reloj."
 ],
 "d": 13,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, describes el diseño (esquemático, diagrama de estados o VHDL). Después, simulas para comprobar la función. Luego, sintetizas y implementas (colocar y conectar). Y por último, asignas pines (fichero de restricciones) a interruptores, LEDs, displays y reloj."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "Una LUT de 4 entradas guarda 16 bits: cada combinación de entradas apunta a un bit de la tabla.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Una LUT de 4 entradas guarda 16 bits: cada combinación de entradas apunta a un bit de la tabla. Así implementa cualquier función de 4 variables. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2428,7 +2743,8 @@ window.REELS = [
 "Describes el diseño (esquemático, diagrama de estados o VHDL).",
 "Simulas para comprobar la función."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La placa Basys tiene una FPGA de Xilinx, interruptores, pulsadores, LEDs, displays de 7 segmentos y un reloj de 50 MHz. Describes el diseño (esquemático, diagrama de estados o VHDL). Con esto ya tienes lo importante de flujo de trabajo en el laboratorio."
 }
 ]
 },
@@ -2444,7 +2760,8 @@ window.REELS = [
 "text": "Lógica programable",
 "sub": "Un dispositivo programable (PLD, FPGA) contiene bloques lógicos y conexiones que se configuran después de fabricar.",
 "d": 6,
-"cap": "Así un mismo chip puede implementar distintos circuitos."
+"cap": "Así un mismo chip puede implementar distintos circuitos.",
+"say": "Vamos con lógica programable. Un dispositivo programable (PLD, FPGA) contiene bloques lógicos y conexiones que se configuran después de fabricar. Así un mismo chip puede implementar distintos circuitos."
 },
 {
 "t": "steps",
@@ -2454,14 +2771,16 @@ window.REELS = [
 "FPGA : muchos bloques lógicos (LUT) y biestables interconectados."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, PLD/PAL/GAL : matrices AND-OR pequeñas y fijas en su estructura. Y por último, FPGA : muchos bloques lógicos (LUT) y biestables interconectados."
 },
 {
 "t": "text",
 "head": "Tabla de verdad en una LUT",
 "body": "Una LUT de 4 entradas guarda 16 bits: cada combinación de entradas apunta a un bit de la tabla.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? Una LUT de 4 entradas guarda 16 bits: cada combinación de entradas apunta a un bit de la tabla. Así implementa cualquier función de 4 variables. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2470,7 +2789,8 @@ window.REELS = [
 "PLD/PAL/GAL : matrices AND-OR pequeñas y fijas en su estructura.",
 "FPGA : muchos bloques lógicos (LUT) y biestables interconectados."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Un dispositivo programable (PLD, FPGA) contiene bloques lógicos y conexiones que se configuran después de fabricar. PLD/PAL/GAL : matrices AND-OR pequeñas y fijas en su estructura. Con esto ya tienes lo importante de lógica programable."
 }
 ]
 },
@@ -2486,7 +2806,8 @@ window.REELS = [
 "text": "Las dos piezas de todo diseño",
 "sub": "Tipos que vas a usar: std_logic (un bit, con valores '0' , '1' , 'Z' , 'X' …), std_logic_vector(3 downto 0) (un bus de…",
 "d": 6,
-"cap": "Tipos que vas a usar: std_logic (un bit, con valores '0' , '1' , 'Z' , 'X' …), std_logic_vector(3 downto 0) (un bus de 4 bits), unsigned / signed…"
+"cap": "Tipos que vas a usar: std_logic (un bit, con valores '0' , '1' , 'Z' , 'X' …), std_logic_vector(3 downto 0) (un bus de 4 bits), unsigned / signed…",
+"say": "Vamos con las dos piezas de todo diseño. Tipos que vas a usar: std_logic (un bit, con valores '0', '1', 'Z', 'X' …), std_logic_vector(3 downto 0) (un bus de 4 bits), unsigned / signed (para aritmética, en ieee.numeric_std ) e integer."
 },
 {
 "t": "steps",
@@ -2496,7 +2817,8 @@ window.REELS = [
 "architecture (arquitectura): lo que hay dentro de la caja."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, entity (entidad): la caja negra. Dice el nombre y los puertos (entradas y salidas). Y por último, architecture (arquitectura): lo que hay dentro de la caja."
 },
 {
 "t": "end",
@@ -2505,7 +2827,8 @@ window.REELS = [
 "entity (entidad): la caja negra . Dice el nombre y los puertos (entradas y salidas).",
 "architecture (arquitectura): lo que hay dentro de la caja."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Tipos que vas a usar: std_logic (un bit, con valores '0', '1', 'Z', 'X' …), std_logic_vector(3 downto 0) (un bus de 4 bits), unsigned / signed (para aritmética, en ieee.numeric_std ) e integer. entity (entidad): la caja negra. Dice el nombre y los puertos (entradas y salidas). Con esto ya tienes lo importante de las dos piezas de todo diseño."
 }
 ]
 },
@@ -2521,7 +2844,8 @@ window.REELS = [
 "text": "Tres estilos de descripción",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con tres estilos de descripción."
 },
 {
 "t": "steps",
@@ -2532,7 +2856,8 @@ window.REELS = [
 "Estructural: instancias de otros componentes conectadas con port map . Es el equivalente a un…"
 ],
 "d": 11,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, flujo de datos: ecuaciones con asignaciones concurrentes ( <= ). Incluye when... else y with... select. Después, comportamiento: dentro de un process con if, case … Se ejecuta en secuencia en la simulación, pero describe hardware. Y por último, estructural: instancias de otros componentes conectadas con port map. Es el equivalente a un esquemático."
 },
 {
 "t": "end",
@@ -2541,7 +2866,8 @@ window.REELS = [
 "Comportamiento: dentro de un process con if , case … Se ejecuta en secuencia en la…",
 "Estructural: instancias de otros componentes conectadas con port map . Es el…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Flujo de datos: ecuaciones con asignaciones concurrentes ( <= ). Incluye when... else y with... select. Comportamiento: dentro de un process con if, case … Se ejecuta en secuencia en la simulación, pero describe hardware. Con esto ya tienes lo importante de tres estilos de descripción."
 }
 ]
 },
@@ -2557,7 +2883,8 @@ window.REELS = [
 "text": "Combinacional y secuencial en VHDL",
 "sub": "",
 "d": 6,
-"cap": ""
+"cap": "",
+"say": "Vamos con combinacional y secuencial en VHDL."
 },
 {
 "t": "steps",
@@ -2567,7 +2894,8 @@ window.REELS = [
 "Secuencial (síncrono): proceso sensible al reloj con rising_edge(clk) . Lo que se asigna ahí…"
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, combinacional: proceso con todas las entradas en la lista de sensibilidad (o asignaciones concurrentes). Si olvidas asignar una salida en alguna rama del if, la herramienta infiere un latch (memoria no deseada). Regla de oro: toda salida se asigna en todos los casos. Y por último, secuencial (síncrono): proceso sensible al reloj con rising_edge(clk). Lo que se asigna ahí se convierte en biestables."
 },
 {
 "t": "end",
@@ -2575,7 +2903,8 @@ window.REELS = [
 "Combinacional: proceso con todas las entradas en la lista de sensibilidad (o…",
 "Secuencial (síncrono): proceso sensible al reloj con rising_edge(clk) . Lo que se…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Secuencial (síncrono): proceso sensible al reloj con rising_edge(clk). Lo que se asigna ahí se convierte en biestables. Con esto ya tienes lo importante de combinacional y secuencial en VHDL."
 }
 ]
 },
@@ -2591,7 +2920,8 @@ window.REELS = [
 "text": "Señales y variables",
 "sub": "Si lees una señal que acabas de asignar en el mismo proceso, ves el valor antiguo .",
 "d": 6,
-"cap": "Si lees una señal que acabas de asignar en el mismo proceso, ves el valor antiguo ."
+"cap": "Si lees una señal que acabas de asignar en el mismo proceso, ves el valor antiguo .",
+"say": "Vamos con señales y variables. Si lees una señal que acabas de asignar en el mismo proceso, ves el valor antiguo. Es una de las trampas más típicas."
 },
 {
 "t": "steps",
@@ -2601,7 +2931,8 @@ window.REELS = [
 "Una variable ( variable ) solo existe dentro de un proceso y se asigna al instante con := ."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "Primero, una señal ( signal ) es un cable (o un biestable): la asignación <= toma efecto al terminar el proceso. Y por último, una variable ( variable ) solo existe dentro de un proceso y se asigna al instante con :=."
 },
 {
 "t": "end",
@@ -2610,7 +2941,8 @@ window.REELS = [
 "Una señal ( signal ) es un cable (o un biestable): la asignación <= toma efecto al…",
 "Una variable ( variable ) solo existe dentro de un proceso y se asigna al instante con…"
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. Si lees una señal que acabas de asignar en el mismo proceso, ves el valor antiguo. Una señal ( signal ) es un cable (o un biestable): la asignación <= toma efecto al terminar el proceso. Con esto ya tienes lo importante de señales y variables."
 }
 ]
 },
@@ -2626,7 +2958,8 @@ window.REELS = [
 "text": "Máquinas de estados en VHDL",
 "sub": "La forma recomendada son dos procesos : uno secuencial que guarda el estado, otro combinacional con el case que calcula…",
 "d": 6,
-"cap": "La forma recomendada son dos procesos : uno secuencial que guarda el estado, otro combinacional con el case que calcula el siguiente estado y la…"
+"cap": "La forma recomendada son dos procesos : uno secuencial que guarda el estado, otro combinacional con el case que calcula el siguiente estado y la…",
+"say": "Vamos con máquinas de estados en VHDL. La forma recomendada son dos procesos : uno secuencial que guarda el estado, otro combinacional con el case que calcula el siguiente estado y la salida. Es la traducción directa del diagrama de estados de Tema 10."
 },
 {
 "t": "steps",
@@ -2636,7 +2969,16 @@ window.REELS = [
 "Es la traducción directa del diagrama de estados de Tema 10 ."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: la forma recomendada son dos procesos : uno secuencial que guarda el estado, otro combinacional con el case que calcula el siguiente estado y la salida. La segunda: es la traducción directa del diagrama de estados de Tema 10."
+},
+{
+"t": "text",
+"head": "Desarrollo teórico a fondo teoría completa, opcional",
+"body": "entity : define los puertos (entrada, salida). architecture : describe cómo funcionan. process : bloque secuencial, con sensibilidad a un reloj o a una lista de señales.",
+"d": 8,
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? entity : define los puertos (entrada, salida). architecture : describe cómo funcionan. process : bloque secuencial, con sensibilidad a un reloj o a una lista de señales. Cuidado. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2644,7 +2986,8 @@ window.REELS = [
 "La forma recomendada son dos procesos : uno secuencial que guarda el estado, otro…",
 "Es la traducción directa del diagrama de estados de Tema 10 ."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. La forma recomendada son dos procesos : uno secuencial que guarda el estado, otro combinacional con el case que calcula el siguiente estado y la salida. Es la traducción directa del diagrama de estados de Tema 10. Con esto ya tienes lo importante de máquinas de estados en VHDL."
 }
 ]
 },
@@ -2660,7 +3003,8 @@ window.REELS = [
 "text": "Qué es VHDL",
 "sub": "VHDL describe circuitos digitales con entidades (su interfaz) y arquitecturas (su funcionamiento).",
 "d": 6,
-"cap": "VHDL describe circuitos digitales con entidades (su interfaz) y arquitecturas (su funcionamiento)."
+"cap": "VHDL describe circuitos digitales con entidades (su interfaz) y arquitecturas (su funcionamiento).",
+"say": "Vamos con qué es VHDL. VHDL describe circuitos digitales con entidades (su interfaz) y arquitecturas (su funcionamiento). Un banco de pruebas (testbench) aplica estímulos y comprueba las salidas."
 },
 {
 "t": "steps",
@@ -2670,14 +3014,16 @@ window.REELS = [
 "Un banco de pruebas (testbench) aplica estímulos y comprueba las salidas."
 ],
 "d": 9,
-"cap": "Léelo una vez y explícalo con tus palabras: así se queda."
+"cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
+"say": "La primera idea es esta: VHDL describe circuitos digitales con entidades (su interfaz) y arquitecturas (su funcionamiento). La segunda: un banco de pruebas (testbench) aplica estímulos y comprueba las salidas."
 },
 {
 "t": "text",
 "head": "Estructura básica",
 "body": "entity : define los puertos (entrada, salida). architecture : describe cómo funcionan. process : bloque secuencial, con sensibilidad a un reloj o a una lista de señales.",
 "d": 8,
-"cap": "La demostración completa está en el tema."
+"cap": "La demostración completa está en el tema.",
+"say": "¿Y de dónde sale esto? entity : define los puertos (entrada, salida). architecture : describe cómo funcionan. process : bloque secuencial, con sensibilidad a un reloj o a una lista de señales. Cuidado. Si quieres la demostración completa, la tienes en el tema."
 },
 {
 "t": "end",
@@ -2685,7 +3031,8 @@ window.REELS = [
 "VHDL describe circuitos digitales con entidades (su interfaz) y arquitecturas (su…",
 "Un banco de pruebas (testbench) aplica estímulos y comprueba las salidas."
 ],
-"d": 7
+"d": 7,
+"say": "Repasemos. VHDL describe circuitos digitales con entidades (su interfaz) y arquitecturas (su funcionamiento). Un banco de pruebas (testbench) aplica estímulos y comprueba las salidas. Con esto ya tienes lo importante de qué es VHDL."
 }
 ]
 }
