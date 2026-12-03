@@ -252,7 +252,7 @@
       var a = document.createElement('a');
       a.href = 'estilos.html'; a.textContent = 'Estilos de la guía';
       var primero = toc.querySelector('.grp ~ .grp, h5 ~ h5');
-      primero ? toc.insertBefore(a, primero) : toc.appendChild(a);
+      primero ? primero.parentNode.insertBefore(a, primero) : toc.appendChild(a);
     }
     var g = document.querySelector('.an-ic .an-cards');
     if (g && !document.querySelector('.an-ic a.an-card[href="estilos.html"]')) {
@@ -273,7 +273,7 @@
   };
 
   function montar() {
-    function todo() { enlaceEstilos(); etiquetar(); colores(); pestanas(); }
+    function todo() { [enlaceEstilos, etiquetar, colores, pestanas].forEach(function (f) { try { f(); } catch (e) {} }); }
     todo();
     setTimeout(todo, 400);
     setTimeout(todo, 1500);
